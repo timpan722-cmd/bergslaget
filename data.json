@@ -1,16 +1,11 @@
 {
- "valid_date": "2026-12-17",
- "updated": "2026-12-17T17:29:32+01:00",
+ "valid_date": "2026-12-18",
+ "updated": "2026-12-18T04:43:51+01:00",
  "fresh_cm": 0,
- "line": "Håll ut i dag. Snön väntas på söndag!",
+ "line": "Grått i dag, men på söndag snöar det!",
  "where": "Grands Montets",
  "where_note": "Djupast snö, öppna pister",
  "days": [
-  {
-   "name": "Tor",
-   "lo": 0,
-   "hi": 0
-  },
   {
    "name": "Fre",
    "lo": 0,
@@ -19,28 +14,33 @@
   {
    "name": "Lör",
    "lo": 0,
-   "hi": 0
+   "hi": 3
   },
   {
    "name": "Sön",
-   "lo": 15,
-   "hi": 19
+   "lo": 10,
+   "hi": 11
   },
   {
    "name": "Mån",
-   "lo": 6,
-   "hi": 7
+   "lo": 4,
+   "hi": 5
+  },
+  {
+   "name": "Tis",
+   "lo": 3,
+   "hi": 10
   }
  ],
  "avalanche": {
   "upper": 3,
   "lower": 2,
-  "limit_m": 3000,
-  "problem": "Vindflak i skuggsidor över 2 000 m. Glidskred i alla väderstreck."
+  "limit_m": 2800,
+  "problem": "Vindflak i alla väderstreck över 2 800 m. Glidskred i alla lägen."
  },
  "sources": "Météo-France, Skipass, Compagnie du Mont-Blanc",
  "pistes": {
-  "asof": "17 dec kl. 16.42",
+  "asof": "18 dec kl. 04.42",
   "areas": [
    {
     "name": "Grands Montets",
@@ -374,37 +374,11 @@
   ]
  },
  "temp": {
-  "lo": -2,
+  "lo": -3,
   "hi": 0,
   "alt": 1970
  },
- "tomorrow": {
-  "valid_date": "2026-12-18",
-  "title": "grått och blåsigt på fjället",
-  "text": "Mulet, kallare och hård vind på hög höjd. Nya vindflak, håll dig på öppna pister.",
-  "fresh": {
-   "lo": 0,
-   "hi": 2
-  },
-  "where": "Grands Montets",
-  "where_note": "Djupast snö, öppna pister",
-  "wind": {
-   "alt": 2000,
-   "am": 50,
-   "pm": 35
-  },
-  "temp": {
-   "lo": -3,
-   "hi": 0,
-   "alt": 1970
-  },
-  "avalanche": {
-   "upper": 3,
-   "lower": 2,
-   "limit_m": 2800,
-   "problem": "Vindflak i alla väderstreck över 2 800 m. Glidskred i alla lägen."
-  }
- },
+ "tomorrow": null,
  "rapport": {
   "galler": "2026-12-18",
   "snotacke": {
@@ -452,57 +426,57 @@
      "d": "2026-12-18",
      "lo": 0,
      "hi": 0,
-     "rs": 1690,
+     "rs": 1660,
      "tmin": -3,
      "tmax": 0
     },
     {
      "d": "2026-12-19",
-     "lo": 1,
-     "hi": 2,
-     "rs": 1380,
+     "lo": 0,
+     "hi": 3,
+     "rs": 1530,
      "tmin": -4,
-     "tmax": -2
+     "tmax": -1
     },
     {
      "d": "2026-12-20",
-     "lo": 13,
-     "hi": 15,
-     "rs": 1510,
+     "lo": 10,
+     "hi": 11,
+     "rs": 1520,
      "tmin": -5,
      "tmax": -2
     },
     {
      "d": "2026-12-21",
-     "lo": 2,
+     "lo": 4,
      "hi": 5,
-     "rs": 1110,
-     "tmin": -6,
+     "rs": 970,
+     "tmin": -9,
      "tmax": -5
     },
     {
      "d": "2026-12-22",
-     "lo": 7,
-     "hi": 7,
-     "rs": 920,
-     "tmin": -6,
+     "lo": 3,
+     "hi": 10,
+     "rs": 860,
+     "tmin": -9,
      "tmax": -5
     },
     {
      "d": "2026-12-23",
-     "lo": 1,
-     "hi": 1,
-     "rs": 970,
-     "tmin": -8,
+     "lo": 0,
+     "hi": 0,
+     "rs": 990,
+     "tmin": -11,
      "tmax": -5
     },
     {
      "d": "2026-12-24",
      "lo": 0,
      "hi": 0,
-     "rs": 1080,
-     "tmin": -9,
-     "tmax": -5
+     "rs": 1670,
+     "tmin": -6,
+     "tmax": 0
     }
    ],
    "senaste": [
@@ -673,41 +647,41 @@
    ]
   },
   "stationer": {
-   "asof": "17 dec kl. 16.10",
+   "asof": "18 dec kl. 03.10",
    "lista": [
     {
      "namn": "Chamonix",
      "alt": 1042,
-     "temp": 8,
-     "by": 40,
+     "temp": 7,
+     "by": 46,
      "sno": 7
     },
     {
      "namn": "Le Tour",
      "alt": 1500,
-     "temp": 5,
-     "by": 46,
-     "sno": 66
+     "temp": 3,
+     "by": 40,
+     "sno": 65
     },
     {
      "namn": "Aiguilles Rouges",
      "alt": 2365,
-     "temp": 3,
-     "by": 27,
+     "temp": 0,
+     "by": 38,
      "sno": null
     },
     {
      "namn": "Le Couvercle",
      "alt": 2758,
-     "temp": -2,
-     "by": 21,
-     "sno": 149
+     "temp": -3,
+     "by": 75,
+     "sno": 147
     },
     {
      "namn": "Aiguille du Midi",
      "alt": 3845,
-     "temp": -8,
-     "by": 97,
+     "temp": -12,
+     "by": 69,
      "sno": null
     }
    ]
@@ -762,9 +736,16 @@
     "d": "2026-12-18",
     "upper": 3,
     "lower": 2,
-    "limit_m": 2800
+    "limit_m": 2800,
+    "depth": {
+     "Grands Montets": 260,
+     "Brévent": 155,
+     "Flégère": 182,
+     "Balme": 125,
+     "Les Houches": 32
+    }
    }
   ],
-  "kalla": "Källor: Météo-France bulletin 17 dec kl. 16 och mätstationer 17 dec kl. 16.10, Skipass prognos 17 dec kl. 09.35, Compagnie du Mont-Blanc 17 dec kl. 16.42. Snödjup per höjd är avläst ur bulletinens diagram och ungefärligt."
+  "kalla": "Källor: Météo-France bulletin 17 dec kl. 16 och mätstationer 18 dec kl. 03.10, Skipass prognos 17 dec kl. 21.35, Compagnie du Mont-Blanc 18 dec kl. 04.42. Snödjup per höjd är avläst ur bulletinens diagram och ungefärligt."
  }
 }
