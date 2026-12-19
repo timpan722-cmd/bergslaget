@@ -1,118 +1,68 @@
 {
- "valid_date": "2026-12-18",
- "updated": "2026-12-18T04:43:51+01:00",
+ "valid_date": "2026-12-19",
+ "updated": "2026-12-19T11:30:44+01:00",
  "fresh_cm": 0,
- "line": "Grått i dag, men på söndag snöar det!",
- "where": "Grands Montets",
- "where_note": "Djupast snö, öppna pister",
+ "line": "Lavinbulletinen saknas i dag.",
+ "where": "–",
+ "where_note": "Läs bulletinen först",
  "days": [
   {
-   "name": "Fre",
+   "name": "Lör",
+   "lo": 17,
+   "hi": 17
+  },
+  {
+   "name": "Sön",
+   "lo": 13,
+   "hi": 13
+  },
+  {
+   "name": "Mån",
    "lo": 0,
    "hi": 0
   },
   {
-   "name": "Lör",
-   "lo": 0,
-   "hi": 3
-  },
-  {
-   "name": "Sön",
-   "lo": 10,
-   "hi": 11
-  },
-  {
-   "name": "Mån",
-   "lo": 4,
-   "hi": 5
-  },
-  {
    "name": "Tis",
-   "lo": 3,
-   "hi": 10
+   "lo": 0,
+   "hi": 0
+  },
+  {
+   "name": "Ons",
+   "lo": 0,
+   "hi": 0
   }
  ],
  "avalanche": {
-  "upper": 3,
-  "lower": 2,
-  "limit_m": 2800,
-  "problem": "Vindflak i alla väderstreck över 2 800 m. Glidskred i alla lägen."
+  "upper": null,
+  "lower": null,
+  "limit_m": null,
+  "problem": null
  },
- "sources": "Météo-France, Skipass, Compagnie du Mont-Blanc",
+ "sources": "Mountain-Forecast, Skipass, Chamonix-Meteo, Compagnie du Mont-Blanc",
  "pistes": {
-  "asof": "18 dec kl. 04.42",
+  "asof": "19 dec kl. 04.41",
   "areas": [
    {
     "name": "Grands Montets",
-    "lifts": [
-     6,
-     8
-    ],
-    "hours": "09.00–16.30",
-    "note": "Lognan öppnar 19 dec",
-    "runs": {
-     "g": {
-      "open": [
-       "Croix de Lognan",
-       "Le Pré",
-       "Ecuries"
-      ],
-      "closed": 0
-     },
-     "b": {
-      "open": [
-       "Arolles",
-       "Coqs",
-       "Tabe",
-       "Pradian",
-       "Marmottons"
-      ],
-      "closed": 0
-     },
-     "r": {
-      "open": [
-       "Bochard Haut",
-       "Bochard Bas",
-       "Combes"
-      ],
-      "closed": 1
-     },
-     "s": {
-      "open": [
-       "Pylônes Bas",
-       "Chamois"
-      ],
-      "closed": 3
-     }
-    },
+    "lifts": null,
+    "hours": "09.00–16.45",
+    "note": "Pistläge saknas, se skyltar",
+    "runs": {},
     "snow": {
      "depth": 260,
      "fresh": 0,
      "last": "13 dec"
     },
-    "lift_names": {
-     "open": [
-      "Plan Joran",
-      "Bochard",
-      "La Herse",
-      "Retour Pendant",
-      "Tabe",
-      "Marmottons"
-     ],
-     "closed": [
-      "Lognan",
-      "Petit Marmottons"
-     ]
-    }
+    "lift_names": null
    },
    {
     "name": "Brévent",
     "lifts": [
-     9,
+     12,
      12
     ],
     "hours": "08.50–16.45",
-    "note": "Länk till Flégère öppen",
+    "note": "Samaran öppnar i dag",
     "runs": {
      "g": {
       "open": [
@@ -166,13 +116,12 @@
       "Sources",
       "Col Cornu",
       "Funi 2000",
-      "länken till Flégère"
-     ],
-     "closed": [
       "Tapis Savoy",
       "Savoy",
-      "Samaran"
-     ]
+      "Samaran",
+      "länken till Flégère"
+     ],
+     "closed": []
     }
    },
    {
@@ -239,144 +188,36 @@
    },
    {
     "name": "Balme",
-    "lifts": [
-     8,
-     9
-    ],
+    "lifts": null,
     "hours": "09.00–16.30",
-    "note": "Caisets till Le Tour stängd",
-    "runs": {
-     "g": {
-      "open": [],
-      "closed": 0
-     },
-     "b": {
-      "open": [
-       "Col",
-       "Arve",
-       "Liaison Balme",
-       "Retour Charamillon",
-       "Béchat",
-       "Posettes",
-       "Les Crèches",
-       "Esserts Haut",
-       "Esserts Bas",
-       "Liaison Esserts"
-      ],
-      "closed": 0
-     },
-     "r": {
-      "open": [
-       "Ecuries",
-       "Stade",
-       "Solonges Bas",
-       "Solonges Haut",
-       "Alpages",
-       "Aiguillette",
-       "Variante Esserts",
-       "Belle Place Haut"
-      ],
-      "closed": 4
-     },
-     "s": {
-      "open": [
-       "Marmottes"
-      ],
-      "closed": 0
-     }
-    },
+    "note": "Pistläge saknas, se skyltar",
+    "runs": {},
     "snow": {
      "depth": 125,
      "fresh": 0,
      "last": "13 dec"
     },
-    "lift_names": {
-     "open": [
-      "Charamillon",
-      "Vallorcine",
-      "Autannes",
-      "Tête de Balme",
-      "Aiguillette",
-      "Arve",
-      "Col",
-      "Posettes"
-     ],
-     "closed": [
-      "Plan des Reines"
-     ]
-    }
+    "lift_names": null
    },
    {
     "name": "Les Houches",
-    "lifts": [
-     5,
-     14
-    ],
-    "hours": "08.45–15.45",
-    "note": "Bellevue öppnar 19 dec",
-    "runs": {
-     "g": {
-      "open": [
-       "Ecole",
-       "Prarion"
-      ],
-      "closed": 1
-     },
-     "b": {
-      "open": [
-       "Chamois",
-       "La Cha",
-       "Mélèzes",
-       "Aillouds Supérieur"
-      ],
-      "closed": 5
-     },
-     "r": {
-      "open": [
-       "Stade Chamois",
-       "Col de Voza"
-      ],
-      "closed": 16
-     },
-     "s": {
-      "open": [
-       "Kandahar Supérieur"
-      ],
-      "closed": 3
-     }
-    },
+    "lifts": null,
+    "hours": "08.45–16.30",
+    "note": "Pistläge saknas, se skyltar",
+    "runs": {},
     "snow": {
      "depth": 32,
      "fresh": 0,
      "last": "13 dec"
     },
-    "lift_names": {
-     "open": [
-      "Prarion",
-      "Mélèzes",
-      "Ecole",
-      "Kandahar",
-      "Tapis Ecole"
-     ],
-     "closed": [
-      "Bellevue",
-      "Crozat",
-      "Maisonneuve",
-      "Schuss des Dames",
-      "Voza-Prarion",
-      "Grands Bois",
-      "Mont-Blanc",
-      "Planserts",
-      "Col de Voza"
-     ]
-    }
+    "lift_names": null
    }
   ]
  },
  "temp": {
   "lo": -3,
-  "hi": 0,
-  "alt": 1970
+  "hi": -2,
+  "alt": 2525
  },
  "tomorrow": null,
  "rapport": {
@@ -423,60 +264,52 @@
   "snofall": {
    "dagar": [
     {
-     "d": "2026-12-18",
-     "lo": 0,
-     "hi": 0,
-     "rs": 1660,
-     "tmin": -3,
-     "tmax": 0
-    },
-    {
      "d": "2026-12-19",
-     "lo": 0,
-     "hi": 3,
-     "rs": 1530,
+     "lo": 13,
+     "hi": 13,
+     "rs": 1480,
      "tmin": -4,
-     "tmax": -1
+     "tmax": -2
     },
     {
      "d": "2026-12-20",
      "lo": 10,
-     "hi": 11,
-     "rs": 1520,
+     "hi": 10,
+     "rs": 1430,
      "tmin": -5,
      "tmax": -2
     },
     {
      "d": "2026-12-21",
-     "lo": 4,
-     "hi": 5,
-     "rs": 970,
-     "tmin": -9,
+     "lo": 3,
+     "hi": 3,
+     "rs": 1020,
+     "tmin": -8,
      "tmax": -5
     },
     {
      "d": "2026-12-22",
      "lo": 3,
-     "hi": 10,
-     "rs": 860,
-     "tmin": -9,
+     "hi": 3,
+     "rs": 990,
+     "tmin": -8,
      "tmax": -5
     },
     {
      "d": "2026-12-23",
      "lo": 0,
      "hi": 0,
-     "rs": 990,
-     "tmin": -11,
-     "tmax": -5
+     "rs": 900,
+     "tmin": -9,
+     "tmax": -6
     },
     {
      "d": "2026-12-24",
      "lo": 0,
      "hi": 0,
-     "rs": 1670,
-     "tmin": -6,
-     "tmax": 0
+     "rs": 2180,
+     "tmin": -7,
+     "tmax": 2
     }
    ],
    "senaste": [
@@ -513,49 +346,8 @@
    ]
   },
   "lavin": {
-   "problem": [
-    {
-     "namn": "Vindflak",
-     "hojd": "Mest över 2 800 m",
-     "vader": [
-      "V",
-      "NV",
-      "N",
-      "NO",
-      "O"
-     ],
-     "storlek": "1–2",
-     "text": "Över 2 800 m i alla väderstreck, ibland långt från kammarna."
-    },
-    {
-     "namn": "Svagt skikt",
-     "hojd": "Över 2 500 m",
-     "vader": [
-      "NV",
-      "N",
-      "NO"
-     ],
-     "storlek": "upp till 3",
-     "text": "Svårt att lösa ut, men kan dra med mycket snö."
-    },
-    {
-     "namn": "Glidskred",
-     "hojd": "Alla höjder",
-     "vader": [
-      "N",
-      "NO",
-      "O",
-      "SO",
-      "S",
-      "SV",
-      "V",
-      "NV"
-     ],
-     "storlek": "1–2",
-     "text": "Kommer av sig själva, dygnet runt. Risken minskar när det blir kallare."
-    }
-   ],
-   "trend": "Lördag: fortsatt betydande fara. Vinden håller i sig och flaken finns kvar."
+   "problem": [],
+   "trend": "Bulletinen för 19 dec saknas. Den från 17 dec väntade fortsatt betydande fara i dag."
   },
   "vind": {
    "start": "2026-12-11",
@@ -744,8 +536,244 @@
      "Balme": 125,
      "Les Houches": 32
     }
+   },
+   {
+    "d": "2026-12-19",
+    "upper": null,
+    "lower": null,
+    "limit_m": null,
+    "depth": {
+     "Grands Montets": 260,
+     "Brévent": 155,
+     "Flégère": 182,
+     "Balme": 125,
+     "Les Houches": 32
+    }
    }
   ],
-  "kalla": "Källor: Météo-France bulletin 17 dec kl. 16 och mätstationer 18 dec kl. 03.10, Skipass prognos 17 dec kl. 21.35, Compagnie du Mont-Blanc 18 dec kl. 04.42. Snödjup per höjd är avläst ur bulletinens diagram och ungefärligt."
+  "kalla": "Källor: Météo-France bulletin 17 dec kl. 16 för 18 dec (snötäcke och vind, bulletinen för 19 dec gick inte att hämta) och mätstationer 18 dec kl. 10.10, Skipass prognos 18 dec kl. 09.45, Compagnie du Mont-Blanc 19 dec kl. 04.41 (pist- och liftstatus kunde bara läsas för Brévent och Flégère)."
+ },
+ "berg": {
+  "plats": "Le Brévent",
+  "alt": 2525,
+  "asof": "19 dec kl. 06.00",
+  "rader": [
+   {
+    "d": "2026-12-19",
+    "del": "Förmiddag",
+    "v": "Lätt snö",
+    "w": 30,
+    "r": 225,
+    "s": 2,
+    "hi": -3,
+    "lo": -3,
+    "k": -10,
+    "noll": 1600
+   },
+   {
+    "d": "2026-12-19",
+    "del": "Eftermiddag",
+    "v": "Mulet",
+    "w": 20,
+    "r": 180,
+    "s": 0,
+    "hi": -2,
+    "lo": -3,
+    "k": -9,
+    "noll": 1900
+   },
+   {
+    "d": "2026-12-19",
+    "del": "Natt",
+    "v": "Kraftig snö",
+    "w": 10,
+    "r": 202.5,
+    "s": 15,
+    "hi": -5,
+    "lo": -6,
+    "k": -10,
+    "noll": 1400
+   },
+   {
+    "d": "2026-12-20",
+    "del": "Förmiddag",
+    "v": "Lätt snö",
+    "w": 10,
+    "r": 225,
+    "s": 5,
+    "hi": -6,
+    "lo": -6,
+    "k": -10,
+    "noll": 1450
+   },
+   {
+    "d": "2026-12-20",
+    "del": "Eftermiddag",
+    "v": "Lätt snö",
+    "w": 10,
+    "r": 225,
+    "s": 2,
+    "hi": -6,
+    "lo": -7,
+    "k": -10,
+    "noll": 1500
+   },
+   {
+    "d": "2026-12-20",
+    "del": "Natt",
+    "v": "Snö",
+    "w": 5,
+    "r": 270,
+    "s": 6,
+    "hi": -7,
+    "lo": -9,
+    "k": -12,
+    "noll": 1300
+   },
+   {
+    "d": "2026-12-21",
+    "del": "Förmiddag",
+    "v": "Mulet",
+    "w": 5,
+    "r": 315,
+    "s": 0,
+    "hi": -8,
+    "lo": -9,
+    "k": -12,
+    "noll": 1050
+   },
+   {
+    "d": "2026-12-21",
+    "del": "Eftermiddag",
+    "v": "Växlande",
+    "w": 5,
+    "r": 292.5,
+    "s": 0,
+    "hi": -9,
+    "lo": -9,
+    "k": -13,
+    "noll": 1150
+   },
+   {
+    "d": "2026-12-21",
+    "del": "Natt",
+    "v": "Mulet",
+    "w": 15,
+    "r": 202.5,
+    "s": 0,
+    "hi": -6,
+    "lo": -8,
+    "k": -12,
+    "noll": 750
+   },
+   {
+    "d": "2026-12-22",
+    "del": "Förmiddag",
+    "v": "Mulet",
+    "w": 5,
+    "r": 202.5,
+    "s": 0,
+    "hi": -7,
+    "lo": -8,
+    "k": -8,
+    "noll": 1200
+   },
+   {
+    "d": "2026-12-22",
+    "del": "Eftermiddag",
+    "v": "Mulet",
+    "w": 5,
+    "r": 90,
+    "s": 0,
+    "hi": -8,
+    "lo": -8,
+    "k": -8,
+    "noll": 1200
+   },
+   {
+    "d": "2026-12-22",
+    "del": "Natt",
+    "v": "Växlande",
+    "w": 5,
+    "r": 0,
+    "s": 0,
+    "hi": -6,
+    "lo": -7,
+    "k": -10,
+    "noll": 950
+   },
+   {
+    "d": "2026-12-23",
+    "del": "Förmiddag",
+    "v": "Växlande",
+    "w": 10,
+    "r": 0,
+    "s": 0,
+    "hi": -7,
+    "lo": -7,
+    "k": -12,
+    "noll": 950
+   },
+   {
+    "d": "2026-12-23",
+    "del": "Eftermiddag",
+    "v": "Växlande",
+    "w": 10,
+    "r": 45,
+    "s": 0,
+    "hi": -8,
+    "lo": -9,
+    "k": -14,
+    "noll": 1150
+   },
+   {
+    "d": "2026-12-23",
+    "del": "Natt",
+    "v": "Klart",
+    "w": 5,
+    "r": 45,
+    "s": 0,
+    "hi": -5,
+    "lo": -7,
+    "k": -10,
+    "noll": 550
+   },
+   {
+    "d": "2026-12-24",
+    "del": "Förmiddag",
+    "v": "Klart",
+    "w": 15,
+    "r": 45,
+    "s": 0,
+    "hi": -2,
+    "lo": -4,
+    "k": -9,
+    "noll": 1200
+   },
+   {
+    "d": "2026-12-24",
+    "del": "Eftermiddag",
+    "v": "Klart",
+    "w": 10,
+    "r": 45,
+    "s": 0,
+    "hi": -2,
+    "lo": -2,
+    "k": -6,
+    "noll": 1400
+   },
+   {
+    "d": "2026-12-24",
+    "del": "Natt",
+    "v": "Klart",
+    "w": 10,
+    "r": 67.5,
+    "s": 0,
+    "hi": 0,
+    "lo": -1,
+    "k": -5,
+    "noll": 1350
+   }
+  ]
  }
 }
