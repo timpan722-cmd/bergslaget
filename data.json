@@ -1,6 +1,6 @@
 {
  "valid_date": "2026-12-19",
- "updated": "2026-12-19T11:30:44+01:00",
+ "updated": "2026-12-19T18:13:24+01:00",
  "fresh_cm": 0,
  "line": "Lavinbulletinen saknas i dag.",
  "where": "–",
@@ -38,38 +38,89 @@
   "limit_m": null,
   "problem": null
  },
- "sources": "Mountain-Forecast, Skipass, Chamonix-Meteo, Compagnie du Mont-Blanc",
+ "sources": "Météo-France, Mountain-Forecast, Compagnie du Mont-Blanc, Skipass",
  "pistes": {
-  "asof": "19 dec kl. 04.41",
+  "asof": "19 dec kl. 08.09",
   "areas": [
    {
     "name": "Grands Montets",
-    "lifts": null,
+    "lifts": [
+     8,
+     8
+    ],
     "hours": "09.00–16.45",
-    "note": "Pistläge saknas, se skyltar",
-    "runs": {},
+    "note": "Alla liftar öppna",
+    "runs": {
+     "g": {
+      "open": [
+       "Marmottons",
+       "Croix de Lognan",
+       "Le Pré",
+       "Ecuries"
+      ],
+      "closed": 0
+     },
+     "b": {
+      "open": [
+       "Pierre à Ric",
+       "Arolles",
+       "Coqs",
+       "Tabe",
+       "Pradian"
+      ],
+      "closed": 0
+     },
+     "r": {
+      "open": [
+       "Bochard Haut",
+       "Bochard Bas",
+       "Combes"
+      ],
+      "closed": 0
+     },
+     "s": {
+      "open": [
+       "Pylônes Bas",
+       "Chamois"
+      ],
+      "closed": 3
+     }
+    },
     "snow": {
      "depth": 260,
      "fresh": 0,
      "last": "13 dec"
     },
-    "lift_names": null
+    "lift_names": {
+     "open": [
+      "Plan Joran",
+      "Lognan",
+      "Bochard",
+      "La Herse",
+      "Retour Pendant",
+      "Tabe",
+      "Petit Marmottons",
+      "Marmottons"
+     ],
+     "closed": []
+    }
    },
    {
     "name": "Brévent",
     "lifts": [
-     12,
+     11,
      12
     ],
     "hours": "08.50–16.45",
-    "note": "Samaran öppnar i dag",
+    "note": "Savoy är stängd",
     "runs": {
      "g": {
       "open": [
        "Retour Planpraz",
-       "Verte 2000"
+       "Verte 2000",
+       "Samaran"
       ],
-      "closed": 2
+      "closed": 1
      },
      "b": {
       "open": [
@@ -117,11 +168,12 @@
       "Col Cornu",
       "Funi 2000",
       "Tapis Savoy",
-      "Savoy",
       "Samaran",
       "länken till Flégère"
      ],
-     "closed": []
+     "closed": [
+      "Savoy"
+     ]
     }
    },
    {
@@ -188,29 +240,142 @@
    },
    {
     "name": "Balme",
-    "lifts": null,
+    "lifts": [
+     8,
+     9
+    ],
     "hours": "09.00–16.30",
-    "note": "Pistläge saknas, se skyltar",
-    "runs": {},
+    "note": "Plan des Reines är stängd",
+    "runs": {
+     "g": {
+      "open": [],
+      "closed": 0
+     },
+     "b": {
+      "open": [
+       "Col",
+       "Arve",
+       "Liaison Balme",
+       "Retour Charamillon",
+       "Béchat",
+       "Posettes",
+       "Les Crèches",
+       "Esserts Haut",
+       "Esserts Bas",
+       "Liaison Esserts"
+      ],
+      "closed": 0
+     },
+     "r": {
+      "open": [
+       "Ecuries",
+       "Stade",
+       "Solonges Bas",
+       "Solonges Haut",
+       "Alpages",
+       "Aiguillette",
+       "Variante Esserts",
+       "Belle Place Haut"
+      ],
+      "closed": 3
+     },
+     "s": {
+      "open": [
+       "Marmottes",
+       "Belle Place Bas"
+      ],
+      "closed": 0
+     }
+    },
     "snow": {
      "depth": 125,
      "fresh": 0,
      "last": "13 dec"
     },
-    "lift_names": null
+    "lift_names": {
+     "open": [
+      "Charamillon",
+      "Vallorcine",
+      "Autannes",
+      "Tête de Balme",
+      "Aiguillette",
+      "Arve",
+      "Col",
+      "Posettes"
+     ],
+     "closed": [
+      "Plan des Reines"
+     ]
+    }
    },
    {
     "name": "Les Houches",
-    "lifts": null,
+    "lifts": [
+     9,
+     14
+    ],
     "hours": "08.45–16.30",
-    "note": "Pistläge saknas, se skyltar",
-    "runs": {},
+    "note": "Snöbrist på många pister",
+    "runs": {
+     "g": {
+      "open": [
+       "Ecole",
+       "Mont-Blanc",
+       "Prarion"
+      ],
+      "closed": 0
+     },
+     "b": {
+      "open": [
+       "Chamois",
+       "La Cha",
+       "Aillouds Supérieur",
+       "Mélèzes",
+       "Piste à Léon"
+      ],
+      "closed": 4
+     },
+     "r": {
+      "open": [
+       "Col de Voza",
+       "Stade Chamois",
+       "Stade FIS"
+      ],
+      "closed": 14
+     },
+     "s": {
+      "open": [
+       "Variante Hôtel",
+       "Kandahar Supérieur"
+      ],
+      "closed": 3
+     }
+    },
     "snow": {
      "depth": 32,
      "fresh": 0,
      "last": "13 dec"
     },
-    "lift_names": null
+    "lift_names": {
+     "open": [
+      "Bellevue",
+      "Prarion",
+      "Mélèzes",
+      "Ecole",
+      "Kandahar",
+      "Schuss des Dames",
+      "Voza-Prarion",
+      "Mont-Blanc",
+      "Tapis Ecole"
+     ],
+     "closed": [
+      "Crozat",
+      "Maisonneuve",
+      "Grands Bois",
+      "Plancerts",
+      "Col de Voza"
+     ]
+    }
    }
   ]
  },
@@ -219,58 +384,76 @@
   "hi": -2,
   "alt": 2525
  },
- "tomorrow": null,
+ "tomorrow": {
+  "valid_date": "2026-12-20",
+  "title": "nysnö men många vindflak",
+  "text": "Snö i natt, solglimtar på förmiddagen, skurar sedan. Håll er på öppna pister.",
+  "fresh": {
+   "lo": 22,
+   "hi": 22
+  },
+  "where": "Grands Montets",
+  "where_note": "Djupast snö, öppna pister",
+  "wind": {
+   "alt": 2000,
+   "am": 40,
+   "pm": 35
+  },
+  "temp": {
+   "lo": -7,
+   "hi": -6,
+   "alt": 2525
+  },
+  "avalanche": {
+   "upper": 3,
+   "lower": 2,
+   "limit_m": 1800,
+   "problem": "Många vindflak över 1 800 m, ibland långt från kammarna."
+  }
+ },
  "rapport": {
-  "galler": "2026-12-18",
+  "galler": "2026-12-20",
   "snotacke": {
    "hojder": [
     {
      "alt": 1500,
-     "skugga": 70,
-     "sol": 45
+     "skugga": 65,
+     "sol": 40
     },
     {
      "alt": 2000,
-     "skugga": 130,
-     "sol": 120
+     "skugga": 120,
+     "sol": 110
     },
     {
      "alt": 2500,
      "skugga": 170,
-     "sol": 160
+     "sol": 150
     }
    ],
    "skidbart": "1 300–1 400 m",
    "normalt": "Normalt djup för säsongen, mer än normalt över 2 100 m.",
    "kvalitet": [
     {
-     "var": "Väst och öst",
-     "hur": "Skare som inte bär, upp till hög höjd. Mjuknar knappt i vinden."
+     "var": "1 200–1 800 m",
+     "hur": "Nysnö som blir torrare och djupare uppåt, ungefär 15–20 cm vid 1 800 m."
     },
     {
-     "var": "Söder",
-     "hur": "Skaren kan bära. Mjuknar knappt i vinden."
+     "var": "Över 1 800 m",
+     "hur": "20–30 cm vindpåverkad nysnö, oftast på hårt underlag."
     },
     {
-     "var": "Norr",
-     "hur": "Lite puder strax ovanför skogen, skare längre ner. Högre upp växlar hård, vindpackad och tät snö."
+     "var": "Skyddad skugga högt upp",
+     "hur": "Underlaget är ibland mjukare."
     },
     {
-     "var": "Kammar och högalpint",
-     "hur": "Ofta avblåst med gammal hård eller isig snö. Glaciärerna är inte helt täckta."
+     "var": "Nära kammar",
+     "hur": "Skare och hårt packad snö."
     }
    ]
   },
   "snofall": {
    "dagar": [
-    {
-     "d": "2026-12-19",
-     "lo": 13,
-     "hi": 13,
-     "rs": 1480,
-     "tmin": -4,
-     "tmax": -2
-    },
     {
      "d": "2026-12-20",
      "lo": 10,
@@ -346,20 +529,72 @@
    ]
   },
   "lavin": {
-   "problem": [],
-   "trend": "Bulletinen för 19 dec saknas. Den från 17 dec väntade fortsatt betydande fara i dag."
+   "problem": [
+    {
+     "namn": "Vindflak",
+     "hojd": "Mest över 1 800 m",
+     "vader": [
+      "N",
+      "NO",
+      "O",
+      "SO",
+      "S",
+      "SV",
+      "V",
+      "NV"
+     ],
+     "storlek": "1–2",
+     "text": "Fler och tjockare ju högre upp, ibland långt från kammarna."
+    },
+    {
+     "namn": "Svagt skikt",
+     "hojd": "2 500–3 500 m",
+     "vader": [
+      "NV",
+      "N",
+      "NO"
+     ],
+     "storlek": "upp till 3",
+     "text": "Svårt att lösa ut, men kan dra med mycket snö."
+    },
+    {
+     "namn": "Lössnö",
+     "hojd": "Alla höjder",
+     "vader": [
+      "N",
+      "NO",
+      "O",
+      "SO",
+      "S",
+      "SV",
+      "V",
+      "NV"
+     ],
+     "storlek": "1–2",
+     "text": "Mest under nattens snöfall, mindre vid eftermiddagens skurar."
+    },
+    {
+     "namn": "Glidskred",
+     "hojd": "Branta, släta sluttningar",
+     "vader": [
+      "N",
+      "NO",
+      "O",
+      "SO",
+      "S",
+      "SV",
+      "V",
+      "NV"
+     ],
+     "storlek": "1–2",
+     "text": "Sällsynta, på gräs och klipphällar."
+    }
+   ],
+   "trend": "Måndag: fortsatt betydande fara (3). Nya vindflak bildas i hård vind."
   },
   "vind": {
-   "start": "2026-12-11",
+   "start": "2026-12-13",
    "h4000": [
-    80,
-    100,
-    80,
-    90,
-    80,
-    70,
-    80,
-    50,
     50,
     60,
     70,
@@ -379,17 +614,17 @@
     95,
     80,
     80,
-    90
+    90,
+    100,
+    80,
+    60,
+    60,
+    70,
+    80,
+    110,
+    50
    ],
    "h2000": [
-    35,
-    40,
-    30,
-    40,
-    20,
-    20,
-    15,
-    10,
     15,
     20,
     25,
@@ -409,71 +644,79 @@
     20,
     20,
     35,
-    40
+    40,
+    50,
+    40,
+    35,
+    35,
+    40,
+    50,
+    50,
+    30
    ],
    "prognos": [
     {
      "namn": "Natt",
-     "h2000": 50,
-     "h4000": 100,
-     "noll": 2400
+     "h2000": 40,
+     "h4000": 80,
+     "noll": 1600
     },
     {
      "namn": "Morgon",
-     "h2000": 50,
-     "h4000": 100,
-     "noll": 2200
+     "h2000": 40,
+     "h4000": 60,
+     "noll": 1600
     },
     {
      "namn": "Eftermiddag",
      "h2000": 35,
      "h4000": 70,
-     "noll": 2000
+     "noll": 1500
     },
     {
      "namn": "Kväll",
-     "h2000": 35,
-     "h4000": 60,
-     "noll": 1800
+     "h2000": 25,
+     "h4000": 30,
+     "noll": 1400
     }
    ]
   },
   "stationer": {
-   "asof": "18 dec kl. 03.10",
+   "asof": "19 dec kl. 10.10",
    "lista": [
     {
      "namn": "Chamonix",
      "alt": 1042,
-     "temp": 7,
-     "by": 46,
-     "sno": 7
+     "temp": 1,
+     "by": 5,
+     "sno": 4
     },
     {
      "namn": "Le Tour",
      "alt": 1500,
-     "temp": 3,
-     "by": 40,
-     "sno": 65
+     "temp": 0,
+     "by": 6,
+     "sno": 63
     },
     {
      "namn": "Aiguilles Rouges",
      "alt": 2365,
-     "temp": 0,
-     "by": 38,
+     "temp": -3,
+     "by": 59,
      "sno": null
     },
     {
      "namn": "Le Couvercle",
      "alt": 2758,
-     "temp": -3,
-     "by": 75,
-     "sno": 147
+     "temp": -5,
+     "by": 16,
+     "sno": 146
     },
     {
      "namn": "Aiguille du Midi",
      "alt": 3845,
-     "temp": -12,
-     "by": 69,
+     "temp": -9,
+     "by": 85,
      "sno": null
     }
    ]
@@ -549,9 +792,15 @@
      "Balme": 125,
      "Les Houches": 32
     }
+   },
+   {
+    "d": "2026-12-20",
+    "upper": 3,
+    "lower": 2,
+    "limit_m": 1800
    }
   ],
-  "kalla": "Källor: Météo-France bulletin 17 dec kl. 16 för 18 dec (snötäcke och vind, bulletinen för 19 dec gick inte att hämta) och mätstationer 18 dec kl. 10.10, Skipass prognos 18 dec kl. 09.45, Compagnie du Mont-Blanc 19 dec kl. 04.41 (pist- och liftstatus kunde bara läsas för Brévent och Flégère)."
+  "kalla": "Källor: Météo-France bulletin 19 dec kl. 16 (snödjup i sol från 18 dec) och mätstationer 19 dec kl. 10.10, Mountain-Forecast 19 dec kl. 06.00, Compagnie du Mont-Blanc 19 dec kl. 08.09. Skipass snöprognos vid 2 000 m är från 18 dec."
  },
  "berg": {
   "plats": "Le Brévent",
