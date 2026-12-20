@@ -1,25 +1,387 @@
 {
  "valid_date": "2026-12-20",
- "updated": "2026-12-20T04:47:37+01:00",
+ "updated": "2026-12-20T06:12:56+01:00",
  "fresh_cm": null,
- "line": "Färska snörapporter saknas i dag.",
- "where": "–",
- "where_note": "Pistrapporten saknas",
- "days": [],
+ "line": "Nysnö väntas, men många vindflak.",
+ "where": "Grands Montets",
+ "where_note": "Djupast snö, öppna pister",
+ "days": [
+  {
+   "name": "Sön",
+   "lo": 13,
+   "hi": 13
+  },
+  {
+   "name": "Mån",
+   "lo": 0,
+   "hi": 0
+  },
+  {
+   "name": "Tis",
+   "lo": 0,
+   "hi": 0
+  },
+  {
+   "name": "Ons",
+   "lo": 0,
+   "hi": 0
+  },
+  {
+   "name": "Tor",
+   "lo": 0,
+   "hi": 0
+  }
+ ],
  "avalanche": {
   "upper": 3,
   "lower": 2,
   "limit_m": 1800,
   "problem": "Många vindflak över 1 800 m, ibland långt från kammarna."
  },
- "sources": "Météo-France",
+ "sources": "Météo-France, Mountain-Forecast, Compagnie du Mont-Blanc",
  "pistes": {
-  "asof": "saknas",
-  "areas": []
+  "asof": "19 dec kl. 08.09",
+  "areas": [
+   {
+    "name": "Grands Montets",
+    "lifts": [
+     8,
+     8
+    ],
+    "hours": "09.00–16.45",
+    "note": "Alla liftar öppna",
+    "runs": {
+     "g": {
+      "open": [
+       "Marmottons",
+       "Croix de Lognan",
+       "Le Pré",
+       "Ecuries"
+      ],
+      "closed": 0
+     },
+     "b": {
+      "open": [
+       "Pierre à Ric",
+       "Arolles",
+       "Coqs",
+       "Tabe",
+       "Pradian"
+      ],
+      "closed": 0
+     },
+     "r": {
+      "open": [
+       "Bochard Haut",
+       "Bochard Bas",
+       "Combes"
+      ],
+      "closed": 0
+     },
+     "s": {
+      "open": [
+       "Pylônes Bas",
+       "Chamois"
+      ],
+      "closed": 3
+     }
+    },
+    "snow": {
+     "depth": 260,
+     "fresh": 0,
+     "last": "13 dec"
+    },
+    "lift_names": {
+     "open": [
+      "Plan Joran",
+      "Lognan",
+      "Bochard",
+      "La Herse",
+      "Retour Pendant",
+      "Tabe",
+      "Petit Marmottons",
+      "Marmottons"
+     ],
+     "closed": []
+    }
+   },
+   {
+    "name": "Brévent",
+    "lifts": [
+     11,
+     12
+    ],
+    "hours": "08.50–16.45",
+    "note": "Savoy är stängd",
+    "runs": {
+     "g": {
+      "open": [
+       "Retour Planpraz",
+       "Verte 2000",
+       "Samaran"
+      ],
+      "closed": 1
+     },
+     "b": {
+      "open": [
+       "Combe Vioz",
+       "Blanchots",
+       "Stade Géant",
+       "Sources",
+       "Tétras",
+       "Accès Flégère",
+       "Retour Brévent"
+      ],
+      "closed": 0
+     },
+     "r": {
+      "open": [
+       "Mélèze Rouge",
+       "Col Cornu",
+       "Charlanon",
+       "Lycopodes"
+      ],
+      "closed": 0
+     },
+     "s": {
+      "open": [
+       "Charles Bozon",
+       "Variante Bozon",
+       "Bouquetins"
+      ],
+      "closed": 1
+     }
+    },
+    "snow": {
+     "depth": 155,
+     "fresh": 0,
+     "last": "13 dec"
+    },
+    "lift_names": {
+     "open": [
+      "Planpraz",
+      "Altitude 2000",
+      "Brévent",
+      "Charlanon",
+      "Parsa",
+      "Sources",
+      "Col Cornu",
+      "Funi 2000",
+      "Tapis Savoy",
+      "Samaran",
+      "länken till Flégère"
+     ],
+     "closed": [
+      "Savoy"
+     ]
+    }
+   },
+   {
+    "name": "Flégère",
+    "lifts": [
+     7,
+     7
+    ],
+    "hours": "08.50–16.30",
+    "note": "Praz-pisten är stängd",
+    "runs": {
+     "g": {
+      "open": [
+       "Trappe",
+       "Libellules"
+      ],
+      "closed": 0
+     },
+     "b": {
+      "open": [
+       "Chavanne",
+       "Retour Flégère",
+       "Evettes"
+      ],
+      "closed": 0
+     },
+     "r": {
+      "open": [
+       "Index",
+       "Remuaz Bas",
+       "Remuaz Haut",
+       "Pylônes",
+       "Crochues",
+       "Lachenal",
+       "Accès Floria"
+      ],
+      "closed": 0
+     },
+     "s": {
+      "open": [
+       "François Bonlieu",
+       "Floria"
+      ],
+      "closed": 1
+     }
+    },
+    "snow": {
+     "depth": 182,
+     "fresh": 0,
+     "last": "13 dec"
+    },
+    "lift_names": {
+     "open": [
+      "Flégère",
+      "Index",
+      "Floria",
+      "Evettes",
+      "Chavanne",
+      "Trappe",
+      "länken till Brévent"
+     ],
+     "closed": []
+    }
+   },
+   {
+    "name": "Balme",
+    "lifts": [
+     8,
+     9
+    ],
+    "hours": "09.00–16.30",
+    "note": "Plan des Reines är stängd",
+    "runs": {
+     "g": {
+      "open": [],
+      "closed": 0
+     },
+     "b": {
+      "open": [
+       "Col",
+       "Arve",
+       "Liaison Balme",
+       "Retour Charamillon",
+       "Béchat",
+       "Posettes",
+       "Les Crèches",
+       "Esserts Haut",
+       "Esserts Bas",
+       "Liaison Esserts"
+      ],
+      "closed": 0
+     },
+     "r": {
+      "open": [
+       "Ecuries",
+       "Stade",
+       "Solonges Bas",
+       "Solonges Haut",
+       "Alpages",
+       "Aiguillette",
+       "Variante Esserts",
+       "Belle Place Haut"
+      ],
+      "closed": 3
+     },
+     "s": {
+      "open": [
+       "Marmottes",
+       "Belle Place Bas"
+      ],
+      "closed": 0
+     }
+    },
+    "snow": {
+     "depth": 125,
+     "fresh": 0,
+     "last": "13 dec"
+    },
+    "lift_names": {
+     "open": [
+      "Charamillon",
+      "Vallorcine",
+      "Autannes",
+      "Tête de Balme",
+      "Aiguillette",
+      "Arve",
+      "Col",
+      "Posettes"
+     ],
+     "closed": [
+      "Plan des Reines"
+     ]
+    }
+   },
+   {
+    "name": "Les Houches",
+    "lifts": [
+     9,
+     14
+    ],
+    "hours": "08.45–16.30",
+    "note": "Snöbrist på många pister",
+    "runs": {
+     "g": {
+      "open": [
+       "Ecole",
+       "Mont-Blanc",
+       "Prarion"
+      ],
+      "closed": 0
+     },
+     "b": {
+      "open": [
+       "Chamois",
+       "La Cha",
+       "Aillouds Supérieur",
+       "Mélèzes",
+       "Piste à Léon"
+      ],
+      "closed": 4
+     },
+     "r": {
+      "open": [
+       "Col de Voza",
+       "Stade Chamois",
+       "Stade FIS"
+      ],
+      "closed": 14
+     },
+     "s": {
+      "open": [
+       "Variante Hôtel",
+       "Kandahar Supérieur"
+      ],
+      "closed": 3
+     }
+    },
+    "snow": {
+     "depth": 32,
+     "fresh": 0,
+     "last": "13 dec"
+    },
+    "lift_names": {
+     "open": [
+      "Bellevue",
+      "Prarion",
+      "Mélèzes",
+      "Ecole",
+      "Kandahar",
+      "Schuss des Dames",
+      "Voza-Prarion",
+      "Mont-Blanc",
+      "Tapis Ecole"
+     ],
+     "closed": [
+      "Crozat",
+      "Maisonneuve",
+      "Grands Bois",
+      "Plancerts",
+      "Col de Voza"
+     ]
+    }
+   }
+  ]
  },
  "temp": {
-  "lo": null,
-  "hi": null,
+  "lo": -7,
+  "hi": -6,
   "alt": 2525
  },
  "tomorrow": null,
@@ -65,8 +427,80 @@
    ]
   },
   "snofall": {
-   "dagar": [],
-   "senaste": []
+   "dagar": [
+    {
+     "d": "2026-12-20",
+     "lo": 10,
+     "hi": 10,
+     "rs": 1430,
+     "tmin": -5,
+     "tmax": -2
+    },
+    {
+     "d": "2026-12-21",
+     "lo": 3,
+     "hi": 3,
+     "rs": 1020,
+     "tmin": -8,
+     "tmax": -5
+    },
+    {
+     "d": "2026-12-22",
+     "lo": 3,
+     "hi": 3,
+     "rs": 990,
+     "tmin": -8,
+     "tmax": -5
+    },
+    {
+     "d": "2026-12-23",
+     "lo": 0,
+     "hi": 0,
+     "rs": 900,
+     "tmin": -9,
+     "tmax": -6
+    },
+    {
+     "d": "2026-12-24",
+     "lo": 0,
+     "hi": 0,
+     "rs": 2180,
+     "tmin": -7,
+     "tmax": 2
+    }
+   ],
+   "senaste": [
+    {
+     "omr": "Aiguille du Midi",
+     "cm": 70,
+     "d": "2026-12-13"
+    },
+    {
+     "omr": "Flégère",
+     "cm": 15,
+     "d": "2026-12-13"
+    },
+    {
+     "omr": "Brévent",
+     "cm": 13,
+     "d": "2026-12-13"
+    },
+    {
+     "omr": "Grands Montets",
+     "cm": 5,
+     "d": "2026-12-13"
+    },
+    {
+     "omr": "Balme",
+     "cm": 5,
+     "d": "2026-12-13"
+    },
+    {
+     "omr": "Les Houches",
+     "cm": 3,
+     "d": "2026-12-13"
+    }
+   ]
   },
   "lavin": {
    "problem": [
@@ -222,8 +656,44 @@
    ]
   },
   "stationer": {
-   "asof": null,
-   "lista": []
+   "asof": "19 dec kl. 10.10",
+   "lista": [
+    {
+     "namn": "Chamonix",
+     "alt": 1042,
+     "temp": 1,
+     "by": 5,
+     "sno": 4
+    },
+    {
+     "namn": "Le Tour",
+     "alt": 1500,
+     "temp": 0,
+     "by": 6,
+     "sno": 63
+    },
+    {
+     "namn": "Aiguilles Rouges",
+     "alt": 2365,
+     "temp": -3,
+     "by": 59,
+     "sno": null
+    },
+    {
+     "namn": "Le Couvercle",
+     "alt": 2758,
+     "temp": -5,
+     "by": 16,
+     "sno": 146
+    },
+    {
+     "namn": "Aiguille du Midi",
+     "alt": 3845,
+     "temp": -9,
+     "by": 85,
+     "sno": null
+    }
+   ]
   },
   "log": [
    {
@@ -304,7 +774,7 @@
     "limit_m": 1800
    }
   ],
-  "kalla": "Källor: Météo-France bulletin 19 dec kl. 16 (snödjup i sol från 18 dec). Bergsprognosen är från Mountain-Forecast 19 dec kl. 06.00. Pister, stationer och snöprognos gick inte att läsa 20 dec."
+  "kalla": "Källor: Météo-France bulletin 19 dec kl. 16 (snödjup i sol från 18 dec) och mätstationer 19 dec kl. 10.10, Mountain-Forecast 19 dec kl. 06.00, Compagnie du Mont-Blanc 19 dec kl. 08.09. Skipass snöprognos vid 2 000 m är från 18 dec."
  },
  "berg": {
   "plats": "Le Brévent",
