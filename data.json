@@ -1,6 +1,6 @@
 {
  "valid_date": "2026-12-21",
- "updated": "2026-12-21T04:48:50+01:00",
+ "updated": "2026-12-21T16:48:13+01:00",
  "fresh_cm": null,
  "line": "Nysnö i går, men se upp för vindflak.",
  "where": "–",
@@ -323,7 +323,7 @@
     "limit_m": 1800
    }
   ],
-  "kalla": "Källor: Météo-France bulletin 20 dec kl. 16 (läst via risque-avalanche.fr) och Mountain-Forecast 20 dec kl. 06.00. Vindhistoriken är från en äldre bulletin. Pister, stationer och snöprognos gick inte att läsa 21 dec."
+  "kalla": "Källor: Météo-France bulletin 20 dec kl. 16 (läst via risque-avalanche.fr) och Mountain-Forecast 20 dec kl. 06.00. Vindhistoriken är från en äldre bulletin. Bulletinen för 22 dec, nytt väder, pister, stationer och snöprognos gick inte att läsa 21 dec kl. 16.48."
  },
  "berg": {
   "plats": "Le Brévent",
