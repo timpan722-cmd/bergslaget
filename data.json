@@ -1,149 +1,43 @@
 {
- "valid_date": "2026-12-21",
- "updated": "2026-12-21T16:48:13+01:00",
+ "valid_date": "2026-12-22",
+ "updated": "2026-12-22T04:47:22+01:00",
  "fresh_cm": null,
- "line": "Nysnö i går, men se upp för vindflak.",
+ "line": "Lavinbulletinen saknas i dag.",
  "where": "–",
- "where_note": "Pistrapporten saknas",
- "days": [
-  {
-   "name": "Mån",
-   "lo": 0,
-   "hi": 0
-  },
-  {
-   "name": "Tis",
-   "lo": 0,
-   "hi": 0
-  },
-  {
-   "name": "Ons",
-   "lo": 1,
-   "hi": 1
-  },
-  {
-   "name": "Tor",
-   "lo": 0,
-   "hi": 0
-  },
-  {
-   "name": "Fre",
-   "lo": 0,
-   "hi": 0
-  }
- ],
+ "where_note": "Läs bulletinen först",
+ "days": [],
  "avalanche": {
-  "upper": 3,
-  "lower": 2,
-  "limit_m": 1800,
-  "problem": "Vindflak över 1 800 m mot NV, N och O, ofta långt från kammarna."
+  "upper": null,
+  "lower": null,
+  "limit_m": null,
+  "problem": null
  },
- "sources": "Météo-France (via risque-avalanche.fr), Mountain-Forecast",
+ "sources": "Inga källor kunde läsas i nattkörningen 22 dec",
  "pistes": {
   "asof": "saknas",
   "areas": []
  },
  "temp": {
-  "lo": -9,
-  "hi": -8,
+  "lo": null,
+  "hi": null,
   "alt": 2525
  },
  "tomorrow": null,
  "rapport": {
-  "galler": "2026-12-21",
+  "galler": null,
   "snotacke": {
-   "hojder": [
-    {
-     "alt": 1500,
-     "skugga": 85,
-     "sol": 60
-    },
-    {
-     "alt": 2000,
-     "skugga": 120,
-     "sol": 110
-    },
-    {
-     "alt": 2500,
-     "skugga": 200,
-     "sol": 180
-    }
-   ],
-   "skidbart": "1 200 m",
-   "normalt": "Normalt eller något över det normala för säsongen på alla höjder.",
-   "kvalitet": [
-    {
-     "var": "Under 1 800 m",
-     "hur": "Torr nysnö som blir djupare uppåt."
-    },
-    {
-     "var": "Över 1 800 m",
-     "hur": "35–40 cm färsk snö, vindpåverkad från skogsgränsen och ofta på hårt underlag."
-    },
-    {
-     "var": "Nära kammar och toppar",
-     "hur": "Skare och gammal hård eller isig snö."
-    },
-    {
-     "var": "Under dagen",
-     "hur": "Snöbyar ger 3–5 cm till."
-    }
-   ]
+   "hojder": [],
+   "skidbart": null,
+   "normalt": null,
+   "kvalitet": []
   },
   "snofall": {
    "dagar": [],
    "senaste": []
   },
   "lavin": {
-   "problem": [
-    {
-     "namn": "Vindflak",
-     "hojd": "Över 1 800 m",
-     "vader": [
-      "NV",
-      "N",
-      "NO",
-      "O"
-     ],
-     "storlek": "1–2",
-     "text": "Tjockare högre upp, ofta långt från kammarna. Nya tunna flak bildas vid kammar och toppar."
-    },
-    {
-     "namn": "Svagt skikt",
-     "hojd": "2 500–3 500 m",
-     "vader": [
-      "NV",
-      "N",
-      "NO"
-     ],
-     "storlek": "upp till 3",
-     "text": "I skuggsidor. Svårt att lösa ut, men kan dra med mycket snö."
-    },
-    {
-     "namn": "Lössnö",
-     "hojd": "Alla höjder",
-     "vader": [],
-     "storlek": "1, sällan 2",
-     "text": "Enstaka skred under de kraftigaste snöbyarna."
-    },
-    {
-     "namn": "Glidskred",
-     "hojd": "Branta, släta sluttningar",
-     "vader": [
-      "N",
-      "NO",
-      "O",
-      "SO",
-      "S",
-      "SV",
-      "V",
-      "NV"
-     ],
-     "storlek": "1–2",
-     "text": "Sällsynta, på gräs och klipphällar."
-    }
-   ],
-   "trend": "Tisdag: fortsatt betydande fara (3), men svagt minskande."
+   "problem": [],
+   "trend": null
   },
   "vind": {
    "start": "2026-12-13",
@@ -207,32 +101,7 @@
     50,
     30
    ],
-   "prognos": [
-    {
-     "namn": "Natt",
-     "h2000": 25,
-     "h4000": 40,
-     "noll": 1300
-    },
-    {
-     "namn": "Morgon",
-     "h2000": 25,
-     "h4000": 50,
-     "noll": 1200
-    },
-    {
-     "namn": "Eftermiddag",
-     "h2000": 15,
-     "h4000": 40,
-     "noll": 1300
-    },
-    {
-     "namn": "Kväll",
-     "h2000": 20,
-     "h4000": 40,
-     "noll": 1600
-    }
-   ]
+   "prognos": []
   },
   "stationer": {
    "asof": null,
@@ -321,9 +190,15 @@
     "upper": 3,
     "lower": 2,
     "limit_m": 1800
+   },
+   {
+    "d": "2026-12-22",
+    "upper": null,
+    "lower": null,
+    "limit_m": null
    }
   ],
-  "kalla": "Källor: Météo-France bulletin 20 dec kl. 16 (läst via risque-avalanche.fr) och Mountain-Forecast 20 dec kl. 06.00. Vindhistoriken är från en äldre bulletin. Bulletinen för 22 dec, nytt väder, pister, stationer och snöprognos gick inte att läsa 21 dec kl. 16.48."
+  "kalla": "Inga källor kunde läsas 22 dec kl. 04.47 (webbhämtning nekad). Vindhistoriken är från en äldre bulletin och Le Brévent-prognosen från 20 dec kl. 06.00."
  },
  "berg": {
   "plats": "Le Brévent",
