@@ -1,10 +1,10 @@
 {
  "valid_date": "2026-12-22",
- "updated": "2026-12-22T12:50:18+01:00",
- "fresh_cm": null,
- "line": "Nysnö och sol på väg in!",
+ "updated": "2026-12-22T12:54:37+01:00",
+ "fresh_cm": 0,
+ "line": "30–50 cm nysnö sedan i helgen!",
  "where": "Grands Montets",
- "where_note": "40 cm nytt, öppna pister",
+ "where_note": "300 cm snö, öppna pister",
  "days": [
   {
    "name": "Tis",
@@ -38,7 +38,7 @@
   "limit_m": 1800,
   "problem": "Lätta flak i nysnön nära kammar, mest N till O. Under 1 800 m: 2."
  },
- "sources": "Météo-France, Mountain-Forecast, Compagnie du Mont-Blanc",
+ "sources": "Météo-France, Mountain-Forecast, Compagnie du Mont-Blanc, Skipass",
  "pistes": {
   "asof": "21 dec kl. 19.14",
   "areas": [
@@ -49,7 +49,7 @@
      8
     ],
     "hours": "09.00–16.45",
-    "note": "40 cm nysnö i går",
+    "note": "40 cm nysnö 21 dec",
     "runs": {
      "g": {
       "open": [
@@ -87,8 +87,8 @@
      }
     },
     "snow": {
-     "depth": 260,
-     "fresh": 40,
+     "depth": 300,
+     "fresh": 0,
      "last": "21 dec"
     },
     "lift_names": {
@@ -154,7 +154,7 @@
     },
     "snow": {
      "depth": 155,
-     "fresh": 11,
+     "fresh": 0,
      "last": "21 dec"
     },
     "lift_names": {
@@ -220,8 +220,8 @@
     },
     "snow": {
      "depth": 182,
-     "fresh": 27,
-     "last": "20 dec"
+     "fresh": 0,
+     "last": "21 dec"
     },
     "lift_names": {
      "open": [
@@ -286,8 +286,8 @@
      }
     },
     "snow": {
-     "depth": 125,
-     "fresh": 15,
+     "depth": 100,
+     "fresh": 0,
      "last": "21 dec"
     },
     "lift_names": {
@@ -352,8 +352,8 @@
      }
     },
     "snow": {
-     "depth": 32,
-     "fresh": 10,
+     "depth": 55,
+     "fresh": 0,
      "last": "21 dec"
     },
     "lift_names": {
@@ -391,11 +391,107 @@
    "hojder": [],
    "skidbart": null,
    "normalt": null,
-   "kvalitet": []
+   "kvalitet": [
+    {
+     "var": "1 300–1 600 m",
+     "hur": "15–30 cm fuktig nysnö."
+    },
+    {
+     "var": "Över 1 600 m",
+     "hur": "30–50 cm ganska lätt nysnö på hårt underlag."
+    },
+    {
+     "var": "Nära kammar",
+     "hur": "Vindpåverkad snö."
+    }
+   ]
   },
   "snofall": {
-   "dagar": [],
-   "senaste": []
+   "dagar": [
+    {
+     "d": "2026-12-22",
+     "lo": 0,
+     "hi": 0,
+     "rs": 1210,
+     "tmin": -7,
+     "tmax": -4
+    },
+    {
+     "d": "2026-12-23",
+     "lo": 0,
+     "hi": 0,
+     "rs": 1190,
+     "tmin": -7,
+     "tmax": -4
+    },
+    {
+     "d": "2026-12-24",
+     "lo": 0,
+     "hi": 0,
+     "rs": 2110,
+     "tmin": -5,
+     "tmax": 2
+    },
+    {
+     "d": "2026-12-25",
+     "lo": 0,
+     "hi": 0,
+     "rs": 3090,
+     "tmin": 3,
+     "tmax": 5
+    },
+    {
+     "d": "2026-12-26",
+     "lo": 0,
+     "hi": 0,
+     "rs": 3620,
+     "tmin": 4,
+     "tmax": 8
+    },
+    {
+     "d": "2026-12-27",
+     "lo": 4,
+     "hi": 4,
+     "rs": 1230,
+     "tmin": -7,
+     "tmax": 2
+    },
+    {
+     "d": "2026-12-28",
+     "lo": 0,
+     "hi": 0,
+     "rs": 1570,
+     "tmin": -5,
+     "tmax": -1
+    }
+   ],
+   "senaste": [
+    {
+     "omr": "Grands Montets",
+     "cm": 40,
+     "d": "2026-12-21"
+    },
+    {
+     "omr": "Flégère",
+     "cm": 27,
+     "d": "2026-12-20"
+    },
+    {
+     "omr": "Balme",
+     "cm": 15,
+     "d": "2026-12-21"
+    },
+    {
+     "omr": "Brévent",
+     "cm": 11,
+     "d": "2026-12-21"
+    },
+    {
+     "omr": "Les Houches",
+     "cm": 10,
+     "d": "2026-12-21"
+    }
+   ]
   },
   "lavin": {
    "problem": [
@@ -523,8 +619,44 @@
    "prognos": []
   },
   "stationer": {
-   "asof": null,
-   "lista": []
+   "asof": "21 dec kl. 13.10",
+   "lista": [
+    {
+     "namn": "Chamonix",
+     "alt": 1042,
+     "temp": 1,
+     "by": 6,
+     "sno": 10
+    },
+    {
+     "namn": "Le Tour",
+     "alt": 1500,
+     "temp": 0,
+     "by": 16,
+     "sno": 93
+    },
+    {
+     "namn": "Aiguilles Rouges",
+     "alt": 2365,
+     "temp": -6,
+     "by": 19,
+     "sno": null
+    },
+    {
+     "namn": "Le Couvercle",
+     "alt": 2758,
+     "temp": -9,
+     "by": 11,
+     "sno": 184
+    },
+    {
+     "namn": "Aiguille du Midi",
+     "alt": 3845,
+     "temp": -15,
+     "by": 31,
+     "sno": null
+    }
+   ]
   },
   "log": [
    {
@@ -616,15 +748,15 @@
     "lower": 2,
     "limit_m": 1800,
     "depth": {
-     "Grands Montets": 260,
+     "Grands Montets": 300,
      "Brévent": 155,
      "Flégère": 182,
-     "Balme": 125,
-     "Les Houches": 32
+     "Balme": 100,
+     "Les Houches": 55
     }
    }
   ],
-  "kalla": "Källor: Météo-France bulletin 21 dec kl. 16, Mountain-Forecast 22 dec kl. 06.00, Compagnie du Mont-Blanc 21 dec kl. 19.14 (planerat för i dag)."
+  "kalla": "Källor: Météo-France bulletin 21 dec kl. 16 och mätstationer 21 dec kl. 13.10, Mountain-Forecast 22 dec kl. 06.00, Compagnie du Mont-Blanc 21 dec kl. 19.14 och snödjup 22 dec, Skipass snöprognos 21 dec kl. 21.35."
  },
  "berg": {
   "plats": "Le Brévent",
