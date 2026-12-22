@@ -1,30 +1,392 @@
 {
  "valid_date": "2026-12-22",
- "updated": "2026-12-22T04:47:22+01:00",
+ "updated": "2026-12-22T12:50:18+01:00",
  "fresh_cm": null,
- "line": "Lavinbulletinen saknas i dag.",
- "where": "–",
- "where_note": "Läs bulletinen först",
- "days": [],
+ "line": "Nysnö och sol på väg in!",
+ "where": "Grands Montets",
+ "where_note": "40 cm nytt, öppna pister",
+ "days": [
+  {
+   "name": "Tis",
+   "lo": 0,
+   "hi": 0
+  },
+  {
+   "name": "Ons",
+   "lo": 0,
+   "hi": 0
+  },
+  {
+   "name": "Tor",
+   "lo": 0,
+   "hi": 0
+  },
+  {
+   "name": "Fre",
+   "lo": 0,
+   "hi": 0
+  },
+  {
+   "name": "Lör",
+   "lo": 0,
+   "hi": 0
+  }
+ ],
  "avalanche": {
-  "upper": null,
-  "lower": null,
-  "limit_m": null,
-  "problem": null
+  "upper": 3,
+  "lower": 2,
+  "limit_m": 1800,
+  "problem": "Lätta flak i nysnön nära kammar, mest N till O. Under 1 800 m: 2."
  },
- "sources": "Inga källor kunde läsas i nattkörningen 22 dec",
+ "sources": "Météo-France, Mountain-Forecast, Compagnie du Mont-Blanc",
  "pistes": {
-  "asof": "saknas",
-  "areas": []
+  "asof": "21 dec kl. 19.14",
+  "areas": [
+   {
+    "name": "Grands Montets",
+    "lifts": [
+     8,
+     8
+    ],
+    "hours": "09.00–16.45",
+    "note": "40 cm nysnö i går",
+    "runs": {
+     "g": {
+      "open": [
+       "Marmottons",
+       "Croix de Lognan",
+       "Le Pré",
+       "Ecuries"
+      ],
+      "closed": 0
+     },
+     "b": {
+      "open": [
+       "Arolles",
+       "Coqs",
+       "Tabe",
+       "Pradian"
+      ],
+      "closed": 0
+     },
+     "r": {
+      "open": [
+       "Bochard Haut",
+       "Bochard Bas",
+       "Combes",
+       "Pierre à Ric"
+      ],
+      "closed": 1
+     },
+     "s": {
+      "open": [
+       "Pylônes Bas",
+       "Chamois"
+      ],
+      "closed": 2
+     }
+    },
+    "snow": {
+     "depth": 260,
+     "fresh": 40,
+     "last": "21 dec"
+    },
+    "lift_names": {
+     "open": [
+      "Plan Joran",
+      "Lognan",
+      "Bochard",
+      "La Herse",
+      "Retour Pendant",
+      "Tabe",
+      "Petit Marmottons",
+      "Marmottons"
+     ],
+     "closed": []
+    }
+   },
+   {
+    "name": "Brévent",
+    "lifts": [
+     10,
+     11
+    ],
+    "hours": "08.50–16.45",
+    "note": "Savoy är stängd",
+    "runs": {
+     "g": {
+      "open": [
+       "Retour Planpraz",
+       "Verte 2000",
+       "Samaran"
+      ],
+      "closed": 0
+     },
+     "b": {
+      "open": [
+       "Combe Vioz",
+       "Blanchots",
+       "Stade Géant",
+       "Sources",
+       "Tétras",
+       "Accès Flégère",
+       "Retour Brévent"
+      ],
+      "closed": 0
+     },
+     "r": {
+      "open": [
+       "Mélèze Rouge",
+       "Col Cornu",
+       "Variante Bozon",
+       "Charlanon",
+       "Lycopodes"
+      ],
+      "closed": 0
+     },
+     "s": {
+      "open": [
+       "Charles Bozon",
+       "Bouquetins"
+      ],
+      "closed": 2
+     }
+    },
+    "snow": {
+     "depth": 155,
+     "fresh": 11,
+     "last": "21 dec"
+    },
+    "lift_names": {
+     "open": [
+      "Planpraz",
+      "Altitude 2000",
+      "Brévent",
+      "Charlanon",
+      "Parsa",
+      "Sources",
+      "Col Cornu",
+      "Funi 2000",
+      "Tapis Savoy",
+      "Samaran"
+     ],
+     "closed": [
+      "Savoy"
+     ]
+    }
+   },
+   {
+    "name": "Flégère",
+    "lifts": [
+     6,
+     6
+    ],
+    "hours": "08.50–16.30",
+    "note": "Index: dålig sikt",
+    "runs": {
+     "g": {
+      "open": [
+       "Trappe",
+       "Libellules"
+      ],
+      "closed": 0
+     },
+     "b": {
+      "open": [
+       "Chavanne",
+       "Retour Flégère",
+       "Evettes"
+      ],
+      "closed": 0
+     },
+     "r": {
+      "open": [
+       "Index",
+       "Remuaz Bas",
+       "Pylônes",
+       "Lachenal",
+       "Remuaz Haut",
+       "Accès Floria"
+      ],
+      "closed": 0
+     },
+     "s": {
+      "open": [
+       "François Bonlieu",
+       "Floria"
+      ],
+      "closed": 2
+     }
+    },
+    "snow": {
+     "depth": 182,
+     "fresh": 27,
+     "last": "20 dec"
+    },
+    "lift_names": {
+     "open": [
+      "Flégère",
+      "Index",
+      "Floria",
+      "Evettes",
+      "Chavanne",
+      "Trappe"
+     ],
+     "closed": []
+    }
+   },
+   {
+    "name": "Balme",
+    "lifts": [
+     9,
+     9
+    ],
+    "hours": "09.00–16.30",
+    "note": "Tête de Balme från kl. 10",
+    "runs": {
+     "g": {
+      "open": [],
+      "closed": 0
+     },
+     "b": {
+      "open": [
+       "Col",
+       "Arve",
+       "Liaison Balme",
+       "Retour Charamillon",
+       "Alpages",
+       "Posettes",
+       "Les Crèches",
+       "Esserts Haut",
+       "Esserts Bas"
+      ],
+      "closed": 0
+     },
+     "r": {
+      "open": [
+       "Caisets",
+       "Ecuries",
+       "Stade",
+       "Solonges Bas",
+       "Solonges Haut",
+       "Béchat",
+       "Aiguillette",
+       "Liaison Esserts",
+       "Variante Esserts",
+       "Belle Place Haut",
+       "Marmottes"
+      ],
+      "closed": 2
+     },
+     "s": {
+      "open": [
+       "Belle Place Bas"
+      ],
+      "closed": 0
+     }
+    },
+    "snow": {
+     "depth": 125,
+     "fresh": 15,
+     "last": "21 dec"
+    },
+    "lift_names": {
+     "open": [
+      "Charamillon",
+      "Vallorcine",
+      "Autannes",
+      "Tête de Balme",
+      "Aiguillette",
+      "Arve",
+      "Col",
+      "Plan des Reines",
+      "Posettes"
+     ],
+     "closed": []
+    }
+   },
+   {
+    "name": "Les Houches",
+    "lifts": [
+     11,
+     14
+    ],
+    "hours": "08.45–16.30",
+    "note": "Snöbrist på flera pister",
+    "runs": {
+     "g": {
+      "open": [
+       "Ecole",
+       "Prarion"
+      ],
+      "closed": 0
+     },
+     "b": {
+      "open": [
+       "Mont-Blanc",
+       "Chamois",
+       "La Cha",
+       "Aillouds Supérieur",
+       "Mélèzes",
+       "Piste à Léon"
+      ],
+      "closed": 4
+     },
+     "r": {
+      "open": [
+       "Bellevue",
+       "Col de Voza",
+       "Stade Chamois",
+       "Stade FIS",
+       "Stade Grand Bois",
+       "Variante Hôtel",
+       "Grand Bois"
+      ],
+      "closed": 12
+     },
+     "s": {
+      "open": [
+       "Kandahar Supérieur"
+      ],
+      "closed": 3
+     }
+    },
+    "snow": {
+     "depth": 32,
+     "fresh": 10,
+     "last": "21 dec"
+    },
+    "lift_names": {
+     "open": [
+      "Bellevue",
+      "Prarion",
+      "Mélèzes",
+      "Ecole",
+      "Kandahar",
+      "Schuss des Dames",
+      "Voza-Prarion",
+      "Grands Bois",
+      "Mont-Blanc",
+      "Col de Voza",
+      "Tapis Ecole"
+     ],
+     "closed": [
+      "Crozat",
+      "Maisonneuve",
+      "Plancerts"
+     ]
+    }
+   }
+  ]
  },
  "temp": {
-  "lo": null,
-  "hi": null,
+  "lo": -7,
+  "hi": -6,
   "alt": 2525
  },
  "tomorrow": null,
  "rapport": {
-  "galler": null,
+  "galler": "2026-12-22",
   "snotacke": {
    "hojder": [],
    "skidbart": null,
@@ -37,7 +399,7 @@
   },
   "lavin": {
    "problem": [],
-   "trend": null
+   "trend": "Onsdag: fortsatt betydande. Torrt med lätt NO-vind, nysnön stabiliseras."
   },
   "vind": {
    "start": "2026-12-13",
@@ -193,137 +555,72 @@
    },
    {
     "d": "2026-12-22",
-    "upper": null,
-    "lower": null,
-    "limit_m": null
+    "upper": 3,
+    "lower": 2,
+    "limit_m": 1800,
+    "depth": {
+     "Grands Montets": 260,
+     "Brévent": 155,
+     "Flégère": 182,
+     "Balme": 125,
+     "Les Houches": 32
+    }
    }
   ],
-  "kalla": "Inga källor kunde läsas 22 dec kl. 04.47 (webbhämtning nekad). Vindhistoriken är från en äldre bulletin och Le Brévent-prognosen från 20 dec kl. 06.00."
+  "kalla": "Källor: Météo-France bulletin 21 dec kl. 16, Mountain-Forecast 22 dec kl. 06.00, Compagnie du Mont-Blanc 21 dec kl. 19.14 (planerat för i dag)."
  },
  "berg": {
   "plats": "Le Brévent",
   "alt": 2525,
-  "asof": "20 dec kl. 06.00",
+  "asof": "22 dec kl. 06.00",
   "rader": [
    {
-    "d": "2026-12-20",
-    "del": "Förmiddag",
-    "v": "Snöbyar",
-    "w": 10,
-    "r": 225,
-    "s": 1,
-    "hi": -6,
-    "lo": -6,
-    "k": -10,
-    "noll": null
-   },
-   {
-    "d": "2026-12-20",
-    "del": "Eftermiddag",
-    "v": "Lätt snö",
-    "w": 10,
-    "r": 202.5,
-    "s": 2,
-    "hi": -6,
-    "lo": -6,
-    "k": -10,
-    "noll": null
-   },
-   {
-    "d": "2026-12-20",
-    "del": "Natt",
-    "v": "Lätt snö",
-    "w": 10,
-    "r": 292.5,
-    "s": 5,
-    "hi": -7,
-    "lo": -8,
-    "k": -12,
-    "noll": null
-   },
-   {
-    "d": "2026-12-21",
-    "del": "Förmiddag",
-    "v": "Mulet",
-    "w": 5,
-    "r": 337.5,
-    "s": 0,
-    "hi": -8,
-    "lo": -8,
-    "k": -11,
-    "noll": null
-   },
-   {
-    "d": "2026-12-21",
-    "del": "Eftermiddag",
-    "v": "Växlande",
-    "w": 5,
-    "r": 315,
-    "s": 0,
-    "hi": -8,
-    "lo": -9,
-    "k": -9,
-    "noll": null
-   },
-   {
-    "d": "2026-12-21",
-    "del": "Natt",
-    "v": "Växlande",
-    "w": 10,
-    "r": 202.5,
-    "s": 0,
-    "hi": -6,
-    "lo": -8,
-    "k": -12,
-    "noll": null
-   },
-   {
     "d": "2026-12-22",
     "del": "Förmiddag",
     "v": "Mulet",
     "w": 10,
-    "r": 180,
+    "r": 202.5,
     "s": 0,
-    "hi": -7,
+    "hi": -6,
     "lo": -7,
-    "k": -11,
-    "noll": null
+    "k": -10,
+    "noll": 1350
    },
    {
     "d": "2026-12-22",
     "del": "Eftermiddag",
-    "v": "Mulet",
+    "v": "Växlande",
     "w": 0,
-    "r": 45,
+    "r": 0,
     "s": 0,
     "hi": -7,
     "lo": -7,
     "k": -7,
-    "noll": null
+    "noll": 1250
    },
    {
     "d": "2026-12-22",
     "del": "Natt",
     "v": "Växlande",
     "w": 5,
-    "r": 337.5,
+    "r": 0,
     "s": 0,
-    "hi": -7,
+    "hi": -6,
     "lo": -7,
     "k": -10,
-    "noll": null
+    "noll": 750
    },
    {
     "d": "2026-12-23",
     "del": "Förmiddag",
-    "v": "Lätt snö",
+    "v": "Mulet",
     "w": 10,
     "r": 0,
-    "s": 1,
-    "hi": -6,
-    "lo": -7,
-    "k": -12,
-    "noll": null
+    "s": 0,
+    "hi": -5,
+    "lo": -6,
+    "k": -10,
+    "noll": 1200
    },
    {
     "d": "2026-12-23",
@@ -332,61 +629,25 @@
     "w": 15,
     "r": 0,
     "s": 0,
-    "hi": -6,
+    "hi": -5,
     "lo": -6,
-    "k": -11,
-    "noll": null
+    "k": -12,
+    "noll": 1350
    },
    {
     "d": "2026-12-23",
     "del": "Natt",
     "v": "Klart",
-    "w": 15,
-    "r": 22.5,
-    "s": 0,
-    "hi": -4,
-    "lo": -6,
-    "k": -12,
-    "noll": null
-   },
-   {
-    "d": "2026-12-24",
-    "del": "Förmiddag",
-    "v": "Klart",
     "w": 20,
     "r": 22.5,
     "s": 0,
-    "hi": -2,
-    "lo": -3,
-    "k": -9,
-    "noll": null
+    "hi": -3,
+    "lo": -5,
+    "k": -11,
+    "noll": 800
    },
    {
     "d": "2026-12-24",
-    "del": "Eftermiddag",
-    "v": "Klart",
-    "w": 20,
-    "r": 0,
-    "s": 0,
-    "hi": -2,
-    "lo": -4,
-    "k": -10,
-    "noll": null
-   },
-   {
-    "d": "2026-12-24",
-    "del": "Natt",
-    "v": "Klart",
-    "w": 15,
-    "r": 22.5,
-    "s": 0,
-    "hi": -2,
-    "lo": -4,
-    "k": -9,
-    "noll": null
-   },
-   {
-    "d": "2026-12-25",
     "del": "Förmiddag",
     "v": "Klart",
     "w": 20,
@@ -395,31 +656,139 @@
     "hi": 0,
     "lo": -1,
     "k": -6,
-    "noll": null
+    "noll": 2050
+   },
+   {
+    "d": "2026-12-24",
+    "del": "Eftermiddag",
+    "v": "Klart",
+    "w": 20,
+    "r": 45,
+    "s": 0,
+    "hi": -1,
+    "lo": -1,
+    "k": -6,
+    "noll": 2300
+   },
+   {
+    "d": "2026-12-24",
+    "del": "Natt",
+    "v": "Klart",
+    "w": 15,
+    "r": 22.5,
+    "s": 0,
+    "hi": 0,
+    "lo": -1,
+    "k": -6,
+    "noll": 2100
+   },
+   {
+    "d": "2026-12-25",
+    "del": "Förmiddag",
+    "v": "Klart",
+    "w": 15,
+    "r": 22.5,
+    "s": 0,
+    "hi": 3,
+    "lo": 1,
+    "k": -3,
+    "noll": 2750
    },
    {
     "d": "2026-12-25",
     "del": "Eftermiddag",
-    "v": "Klart",
+    "v": "Växlande",
     "w": 20,
-    "r": 22.5,
+    "r": 45,
     "s": 0,
-    "hi": -1,
-    "lo": -2,
-    "k": -8,
-    "noll": null
+    "hi": 3,
+    "lo": 3,
+    "k": -1,
+    "noll": 3500
    },
    {
     "d": "2026-12-25",
     "del": "Natt",
     "v": "Klart",
-    "w": 25,
+    "w": 15,
+    "r": 45,
+    "s": 0,
+    "hi": 5,
+    "lo": 4,
+    "k": 0,
+    "noll": 3650
+   },
+   {
+    "d": "2026-12-26",
+    "del": "Förmiddag",
+    "v": "Klart",
+    "w": 5,
+    "r": 67.5,
+    "s": 0,
+    "hi": 5,
+    "lo": 5,
+    "k": 4,
+    "noll": 3750
+   },
+   {
+    "d": "2026-12-26",
+    "del": "Eftermiddag",
+    "v": "Klart",
+    "w": 5,
+    "r": 292.5,
+    "s": 0,
+    "hi": 5,
+    "lo": 3,
+    "k": 1,
+    "noll": 3600
+   },
+   {
+    "d": "2026-12-26",
+    "del": "Natt",
+    "v": "Växlande",
+    "w": 5,
+    "r": 315,
+    "s": 0,
+    "hi": 1,
+    "lo": -3,
+    "k": -7,
+    "noll": 2900
+   },
+   {
+    "d": "2026-12-27",
+    "del": "Förmiddag",
+    "v": "Växlande",
+    "w": 10,
+    "r": 315,
+    "s": 0,
+    "hi": -4,
+    "lo": -5,
+    "k": -10,
+    "noll": 1600
+   },
+   {
+    "d": "2026-12-27",
+    "del": "Eftermiddag",
+    "v": "Växlande",
+    "w": 20,
     "r": 22.5,
     "s": 0,
-    "hi": -1,
-    "lo": -1,
-    "k": -7,
-    "noll": null
+    "hi": -6,
+    "lo": -8,
+    "k": -15,
+    "noll": 1450
+   },
+   {
+    "d": "2026-12-27",
+    "del": "Natt",
+    "v": "Klart",
+    "w": 15,
+    "r": 22.5,
+    "s": 0,
+    "hi": -5,
+    "lo": -8,
+    "k": -14,
+    "noll": 600
    }
   ]
  }
