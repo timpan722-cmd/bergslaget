@@ -1,984 +1,984 @@
 {
- "valid_date": "2026-12-22",
- "updated": "2026-12-22T12:54:37+01:00",
- "fresh_cm": 0,
- "line": "30–50 cm nysnö sedan i helgen!",
- "where": "Grands Montets",
- "where_note": "300 cm snö, öppna pister",
- "days": [
-  {
-   "name": "Tis",
-   "lo": 0,
-   "hi": 0
-  },
-  {
-   "name": "Ons",
-   "lo": 0,
-   "hi": 0
-  },
-  {
-   "name": "Tor",
-   "lo": 0,
-   "hi": 0
-  },
-  {
-   "name": "Fre",
-   "lo": 0,
-   "hi": 0
-  },
-  {
-   "name": "Lör",
-   "lo": 0,
-   "hi": 0
-  }
- ],
- "avalanche": {
-  "upper": 3,
-  "lower": 2,
-  "limit_m": 1800,
-  "problem": "Lätta flak i nysnön nära kammar, mest N till O. Under 1 800 m: 2."
- },
- "sources": "Météo-France, Mountain-Forecast, Compagnie du Mont-Blanc, Skipass",
- "pistes": {
-  "asof": "21 dec kl. 19.14",
-  "areas": [
-   {
-    "name": "Grands Montets",
-    "lifts": [
-     8,
-     8
-    ],
-    "hours": "09.00–16.45",
-    "note": "40 cm nysnö 21 dec",
-    "runs": {
-     "g": {
-      "open": [
-       "Marmottons",
-       "Croix de Lognan",
-       "Le Pré",
-       "Ecuries"
-      ],
-      "closed": 0
-     },
-     "b": {
-      "open": [
-       "Arolles",
-       "Coqs",
-       "Tabe",
-       "Pradian"
-      ],
-      "closed": 0
-     },
-     "r": {
-      "open": [
-       "Bochard Haut",
-       "Bochard Bas",
-       "Combes",
-       "Pierre à Ric"
-      ],
-      "closed": 1
-     },
-     "s": {
-      "open": [
-       "Pylônes Bas",
-       "Chamois"
-      ],
-      "closed": 2
-     }
+  "valid_date": "2026-12-22",
+  "updated": "2026-12-22T17:18:29+01:00",
+  "fresh_cm": 0,
+  "line": "30–50 cm nysnö sedan i helgen!",
+  "where": "Grands Montets",
+  "where_note": "300 cm snö, öppna pister",
+  "days": [
+    {
+      "name": "Tis",
+      "lo": 0,
+      "hi": 0
     },
-    "snow": {
-     "depth": 300,
-     "fresh": 0,
-     "last": "21 dec"
+    {
+      "name": "Ons",
+      "lo": 0,
+      "hi": 0
     },
-    "lift_names": {
-     "open": [
-      "Plan Joran",
-      "Lognan",
-      "Bochard",
-      "La Herse",
-      "Retour Pendant",
-      "Tabe",
-      "Petit Marmottons",
-      "Marmottons"
-     ],
-     "closed": []
+    {
+      "name": "Tor",
+      "lo": 0,
+      "hi": 0
+    },
+    {
+      "name": "Fre",
+      "lo": 0,
+      "hi": 0
+    },
+    {
+      "name": "Lör",
+      "lo": 0,
+      "hi": 0
     }
-   },
-   {
-    "name": "Brévent",
-    "lifts": [
-     10,
-     11
-    ],
-    "hours": "08.50–16.45",
-    "note": "Savoy är stängd",
-    "runs": {
-     "g": {
-      "open": [
-       "Retour Planpraz",
-       "Verte 2000",
-       "Samaran"
-      ],
-      "closed": 0
-     },
-     "b": {
-      "open": [
-       "Combe Vioz",
-       "Blanchots",
-       "Stade Géant",
-       "Sources",
-       "Tétras",
-       "Accès Flégère",
-       "Retour Brévent"
-      ],
-      "closed": 0
-     },
-     "r": {
-      "open": [
-       "Mélèze Rouge",
-       "Col Cornu",
-       "Variante Bozon",
-       "Charlanon",
-       "Lycopodes"
-      ],
-      "closed": 0
-     },
-     "s": {
-      "open": [
-       "Charles Bozon",
-       "Bouquetins"
-      ],
-      "closed": 2
-     }
-    },
-    "snow": {
-     "depth": 155,
-     "fresh": 0,
-     "last": "21 dec"
-    },
-    "lift_names": {
-     "open": [
-      "Planpraz",
-      "Altitude 2000",
-      "Brévent",
-      "Charlanon",
-      "Parsa",
-      "Sources",
-      "Col Cornu",
-      "Funi 2000",
-      "Tapis Savoy",
-      "Samaran"
-     ],
-     "closed": [
-      "Savoy"
-     ]
-    }
-   },
-   {
-    "name": "Flégère",
-    "lifts": [
-     6,
-     6
-    ],
-    "hours": "08.50–16.30",
-    "note": "Index: dålig sikt",
-    "runs": {
-     "g": {
-      "open": [
-       "Trappe",
-       "Libellules"
-      ],
-      "closed": 0
-     },
-     "b": {
-      "open": [
-       "Chavanne",
-       "Retour Flégère",
-       "Evettes"
-      ],
-      "closed": 0
-     },
-     "r": {
-      "open": [
-       "Index",
-       "Remuaz Bas",
-       "Pylônes",
-       "Lachenal",
-       "Remuaz Haut",
-       "Accès Floria"
-      ],
-      "closed": 0
-     },
-     "s": {
-      "open": [
-       "François Bonlieu",
-       "Floria"
-      ],
-      "closed": 2
-     }
-    },
-    "snow": {
-     "depth": 182,
-     "fresh": 0,
-     "last": "21 dec"
-    },
-    "lift_names": {
-     "open": [
-      "Flégère",
-      "Index",
-      "Floria",
-      "Evettes",
-      "Chavanne",
-      "Trappe"
-     ],
-     "closed": []
-    }
-   },
-   {
-    "name": "Balme",
-    "lifts": [
-     9,
-     9
-    ],
-    "hours": "09.00–16.30",
-    "note": "Tête de Balme från kl. 10",
-    "runs": {
-     "g": {
-      "open": [],
-      "closed": 0
-     },
-     "b": {
-      "open": [
-       "Col",
-       "Arve",
-       "Liaison Balme",
-       "Retour Charamillon",
-       "Alpages",
-       "Posettes",
-       "Les Crèches",
-       "Esserts Haut",
-       "Esserts Bas"
-      ],
-      "closed": 0
-     },
-     "r": {
-      "open": [
-       "Caisets",
-       "Ecuries",
-       "Stade",
-       "Solonges Bas",
-       "Solonges Haut",
-       "Béchat",
-       "Aiguillette",
-       "Liaison Esserts",
-       "Variante Esserts",
-       "Belle Place Haut",
-       "Marmottes"
-      ],
-      "closed": 2
-     },
-     "s": {
-      "open": [
-       "Belle Place Bas"
-      ],
-      "closed": 0
-     }
-    },
-    "snow": {
-     "depth": 100,
-     "fresh": 0,
-     "last": "21 dec"
-    },
-    "lift_names": {
-     "open": [
-      "Charamillon",
-      "Vallorcine",
-      "Autannes",
-      "Tête de Balme",
-      "Aiguillette",
-      "Arve",
-      "Col",
-      "Plan des Reines",
-      "Posettes"
-     ],
-     "closed": []
-    }
-   },
-   {
-    "name": "Les Houches",
-    "lifts": [
-     11,
-     14
-    ],
-    "hours": "08.45–16.30",
-    "note": "Snöbrist på flera pister",
-    "runs": {
-     "g": {
-      "open": [
-       "Ecole",
-       "Prarion"
-      ],
-      "closed": 0
-     },
-     "b": {
-      "open": [
-       "Mont-Blanc",
-       "Chamois",
-       "La Cha",
-       "Aillouds Supérieur",
-       "Mélèzes",
-       "Piste à Léon"
-      ],
-      "closed": 4
-     },
-     "r": {
-      "open": [
-       "Bellevue",
-       "Col de Voza",
-       "Stade Chamois",
-       "Stade FIS",
-       "Stade Grand Bois",
-       "Variante Hôtel",
-       "Grand Bois"
-      ],
-      "closed": 12
-     },
-     "s": {
-      "open": [
-       "Kandahar Supérieur"
-      ],
-      "closed": 3
-     }
-    },
-    "snow": {
-     "depth": 55,
-     "fresh": 0,
-     "last": "21 dec"
-    },
-    "lift_names": {
-     "open": [
-      "Bellevue",
-      "Prarion",
-      "Mélèzes",
-      "Ecole",
-      "Kandahar",
-      "Schuss des Dames",
-      "Voza-Prarion",
-      "Grands Bois",
-      "Mont-Blanc",
-      "Col de Voza",
-      "Tapis Ecole"
-     ],
-     "closed": [
-      "Crozat",
-      "Maisonneuve",
-      "Plancerts"
-     ]
-    }
-   }
-  ]
- },
- "temp": {
-  "lo": -7,
-  "hi": -6,
-  "alt": 2525
- },
- "tomorrow": null,
- "rapport": {
-  "galler": "2026-12-22",
-  "snotacke": {
-   "hojder": [],
-   "skidbart": null,
-   "normalt": null,
-   "kvalitet": [
-    {
-     "var": "1 300–1 600 m",
-     "hur": "15–30 cm fuktig nysnö."
-    },
-    {
-     "var": "Över 1 600 m",
-     "hur": "30–50 cm ganska lätt nysnö på hårt underlag."
-    },
-    {
-     "var": "Nära kammar",
-     "hur": "Vindpåverkad snö."
-    }
-   ]
-  },
-  "snofall": {
-   "dagar": [
-    {
-     "d": "2026-12-22",
-     "lo": 0,
-     "hi": 0,
-     "rs": 1210,
-     "tmin": -7,
-     "tmax": -4
-    },
-    {
-     "d": "2026-12-23",
-     "lo": 0,
-     "hi": 0,
-     "rs": 1190,
-     "tmin": -7,
-     "tmax": -4
-    },
-    {
-     "d": "2026-12-24",
-     "lo": 0,
-     "hi": 0,
-     "rs": 2110,
-     "tmin": -5,
-     "tmax": 2
-    },
-    {
-     "d": "2026-12-25",
-     "lo": 0,
-     "hi": 0,
-     "rs": 3090,
-     "tmin": 3,
-     "tmax": 5
-    },
-    {
-     "d": "2026-12-26",
-     "lo": 0,
-     "hi": 0,
-     "rs": 3620,
-     "tmin": 4,
-     "tmax": 8
-    },
-    {
-     "d": "2026-12-27",
-     "lo": 4,
-     "hi": 4,
-     "rs": 1230,
-     "tmin": -7,
-     "tmax": 2
-    },
-    {
-     "d": "2026-12-28",
-     "lo": 0,
-     "hi": 0,
-     "rs": 1570,
-     "tmin": -5,
-     "tmax": -1
-    }
-   ],
-   "senaste": [
-    {
-     "omr": "Grands Montets",
-     "cm": 40,
-     "d": "2026-12-21"
-    },
-    {
-     "omr": "Flégère",
-     "cm": 27,
-     "d": "2026-12-20"
-    },
-    {
-     "omr": "Balme",
-     "cm": 15,
-     "d": "2026-12-21"
-    },
-    {
-     "omr": "Brévent",
-     "cm": 11,
-     "d": "2026-12-21"
-    },
-    {
-     "omr": "Les Houches",
-     "cm": 10,
-     "d": "2026-12-21"
-    }
-   ]
-  },
-  "lavin": {
-   "problem": [
-    {
-     "namn": "Nysnö",
-     "hojd": "Mest över 1 800 m",
-     "vader": [
-      "NV",
-      "N",
-      "O",
-      "SO"
-     ],
-     "storlek": "1–2",
-     "text": "Lätta att lösa ut nära kammar och brytningar. SO på eftermiddagen."
-    },
-    {
-     "namn": "Vindflak",
-     "hojd": "Över 1 800 m",
-     "vader": [
-      "N",
-      "NO",
-      "O",
-      "NV"
-     ],
-     "storlek": "1–2",
-     "text": "SV-vind i natt och på morgonen, NV på eftermiddagen."
-    },
-    {
-     "namn": "Svagt skikt",
-     "hojd": "Över 2 500 m i norr, 2 800 m i söder",
-     "vader": [
-      "N",
-      "NO",
-      "O",
-      "SO",
-      "S",
-      "SV",
-      "V",
-      "NV"
-     ],
-     "storlek": "upp till 3",
-     "text": "Flak ovanpå kan bli djupare och bredare."
-    },
-    {
-     "namn": "Glidskred",
-     "hojd": "Släta sluttningar",
-     "vader": [
-      "N",
-      "NO",
-      "O",
-      "SO",
-      "S",
-      "SV",
-      "V",
-      "NV"
-     ],
-     "storlek": "2",
-     "text": "Sällsynta, kan gå när som helst på gräs och hällar."
-    }
-   ],
-   "trend": "Onsdag: fortsatt betydande. Torrt med lätt NO-vind, nysnön stabiliseras."
-  },
-  "vind": {
-   "start": "2026-12-13",
-   "h4000": [
-    50,
-    60,
-    70,
-    90,
-    80,
-    80,
-    90,
-    70,
-    40,
-    10,
-    20,
-    30,
-    50,
-    70,
-    90,
-    100,
-    95,
-    80,
-    80,
-    90,
-    100,
-    80,
-    60,
-    60,
-    70,
-    80,
-    110,
-    50
-   ],
-   "h2000": [
-    15,
-    20,
-    25,
-    25,
-    25,
-    20,
-    15,
-    30,
-    5,
-    5,
-    15,
-    20,
-    20,
-    25,
-    35,
-    40,
-    20,
-    20,
-    35,
-    40,
-    50,
-    40,
-    35,
-    35,
-    40,
-    50,
-    50,
-    30
-   ],
-   "prognos": []
-  },
-  "stationer": {
-   "asof": "21 dec kl. 13.10",
-   "lista": [
-    {
-     "namn": "Chamonix",
-     "alt": 1042,
-     "temp": 1,
-     "by": 6,
-     "sno": 10
-    },
-    {
-     "namn": "Le Tour",
-     "alt": 1500,
-     "temp": 0,
-     "by": 16,
-     "sno": 93
-    },
-    {
-     "namn": "Aiguilles Rouges",
-     "alt": 2365,
-     "temp": -6,
-     "by": 19,
-     "sno": null
-    },
-    {
-     "namn": "Le Couvercle",
-     "alt": 2758,
-     "temp": -9,
-     "by": 11,
-     "sno": 184
-    },
-    {
-     "namn": "Aiguille du Midi",
-     "alt": 3845,
-     "temp": -15,
-     "by": 31,
-     "sno": null
-    }
-   ]
-  },
-  "log": [
-   {
-    "d": "2026-12-14",
-    "upper": 3,
-    "lower": 2,
-    "limit_m": 2100
-   },
-   {
-    "d": "2026-12-15",
-    "upper": 3,
-    "lower": 2,
-    "limit_m": 2600,
-    "depth": {
-     "Grands Montets": 280,
-     "Brévent": 155,
-     "Flégère": 182,
-     "Balme": 125,
-     "Les Houches": 32
-    }
-   },
-   {
-    "d": "2026-12-16",
-    "upper": 3,
-    "lower": 2,
-    "limit_m": 2000,
-    "depth": {
-     "Grands Montets": 260,
-     "Brévent": 155,
-     "Flégère": 182,
-     "Balme": 125,
-     "Les Houches": 32
-    }
-   },
-   {
-    "d": "2026-12-17",
-    "upper": 3,
-    "lower": 2,
-    "limit_m": 3000,
-    "depth": {
-     "Grands Montets": 260,
-     "Brévent": 155,
-     "Flégère": 182,
-     "Balme": 125,
-     "Les Houches": 32
-    }
-   },
-   {
-    "d": "2026-12-18",
-    "upper": 3,
-    "lower": 2,
-    "limit_m": 2800,
-    "depth": {
-     "Grands Montets": 260,
-     "Brévent": 155,
-     "Flégère": 182,
-     "Balme": 125,
-     "Les Houches": 32
-    }
-   },
-   {
-    "d": "2026-12-19",
-    "upper": null,
-    "lower": null,
-    "limit_m": null,
-    "depth": {
-     "Grands Montets": 260,
-     "Brévent": 155,
-     "Flégère": 182,
-     "Balme": 125,
-     "Les Houches": 32
-    }
-   },
-   {
-    "d": "2026-12-20",
-    "upper": 3,
-    "lower": 2,
-    "limit_m": 1800
-   },
-   {
-    "d": "2026-12-21",
-    "upper": 3,
-    "lower": 2,
-    "limit_m": 1800
-   },
-   {
-    "d": "2026-12-22",
+  ],
+  "avalanche": {
     "upper": 3,
     "lower": 2,
     "limit_m": 1800,
-    "depth": {
-     "Grands Montets": 300,
-     "Brévent": 155,
-     "Flégère": 182,
-     "Balme": 100,
-     "Les Houches": 55
-    }
-   }
-  ],
-  "kalla": "Källor: Météo-France bulletin 21 dec kl. 16 och mätstationer 21 dec kl. 13.10, Mountain-Forecast 22 dec kl. 06.00, Compagnie du Mont-Blanc 21 dec kl. 19.14 och snödjup 22 dec, Skipass snöprognos 21 dec kl. 21.35."
- },
- "berg": {
-  "plats": "Le Brévent",
-  "alt": 2525,
-  "asof": "22 dec kl. 06.00",
-  "rader": [
-   {
-    "d": "2026-12-22",
-    "del": "Förmiddag",
-    "v": "Mulet",
-    "w": 10,
-    "r": 202.5,
-    "s": 0,
-    "hi": -6,
+    "problem": "Lätta flak i nysnön nära kammar, mest N till O. Under 1 800 m: 2."
+  },
+  "sources": "Météo-France, Mountain-Forecast, Compagnie du Mont-Blanc, Skipass",
+  "pistes": {
+    "asof": "21 dec kl. 19.14",
+    "areas": [
+      {
+        "name": "Grands Montets",
+        "lifts": [
+          8,
+          8
+        ],
+        "hours": "09.00–16.45",
+        "note": "40 cm nysnö 21 dec",
+        "runs": {
+          "g": {
+            "open": [
+              "Marmottons",
+              "Croix de Lognan",
+              "Le Pré",
+              "Ecuries"
+            ],
+            "closed": 0
+          },
+          "b": {
+            "open": [
+              "Arolles",
+              "Coqs",
+              "Tabe",
+              "Pradian"
+            ],
+            "closed": 0
+          },
+          "r": {
+            "open": [
+              "Bochard Haut",
+              "Bochard Bas",
+              "Combes",
+              "Pierre à Ric"
+            ],
+            "closed": 1
+          },
+          "s": {
+            "open": [
+              "Pylônes Bas",
+              "Chamois"
+            ],
+            "closed": 2
+          }
+        },
+        "snow": {
+          "depth": 300,
+          "fresh": 0,
+          "last": "21 dec"
+        },
+        "lift_names": {
+          "open": [
+            "Plan Joran",
+            "Lognan",
+            "Bochard",
+            "La Herse",
+            "Retour Pendant",
+            "Tabe",
+            "Petit Marmottons",
+            "Marmottons"
+          ],
+          "closed": []
+        }
+      },
+      {
+        "name": "Brévent",
+        "lifts": [
+          10,
+          11
+        ],
+        "hours": "08.50–16.45",
+        "note": "Savoy är stängd",
+        "runs": {
+          "g": {
+            "open": [
+              "Retour Planpraz",
+              "Verte 2000",
+              "Samaran"
+            ],
+            "closed": 0
+          },
+          "b": {
+            "open": [
+              "Combe Vioz",
+              "Blanchots",
+              "Stade Géant",
+              "Sources",
+              "Tétras",
+              "Accès Flégère",
+              "Retour Brévent"
+            ],
+            "closed": 0
+          },
+          "r": {
+            "open": [
+              "Mélèze Rouge",
+              "Col Cornu",
+              "Variante Bozon",
+              "Charlanon",
+              "Lycopodes"
+            ],
+            "closed": 0
+          },
+          "s": {
+            "open": [
+              "Charles Bozon",
+              "Bouquetins"
+            ],
+            "closed": 2
+          }
+        },
+        "snow": {
+          "depth": 155,
+          "fresh": 0,
+          "last": "21 dec"
+        },
+        "lift_names": {
+          "open": [
+            "Planpraz",
+            "Altitude 2000",
+            "Brévent",
+            "Charlanon",
+            "Parsa",
+            "Sources",
+            "Col Cornu",
+            "Funi 2000",
+            "Tapis Savoy",
+            "Samaran"
+          ],
+          "closed": [
+            "Savoy"
+          ]
+        }
+      },
+      {
+        "name": "Flégère",
+        "lifts": [
+          6,
+          6
+        ],
+        "hours": "08.50–16.30",
+        "note": "Index: dålig sikt",
+        "runs": {
+          "g": {
+            "open": [
+              "Trappe",
+              "Libellules"
+            ],
+            "closed": 0
+          },
+          "b": {
+            "open": [
+              "Chavanne",
+              "Retour Flégère",
+              "Evettes"
+            ],
+            "closed": 0
+          },
+          "r": {
+            "open": [
+              "Index",
+              "Remuaz Bas",
+              "Pylônes",
+              "Lachenal",
+              "Remuaz Haut",
+              "Accès Floria"
+            ],
+            "closed": 0
+          },
+          "s": {
+            "open": [
+              "François Bonlieu",
+              "Floria"
+            ],
+            "closed": 2
+          }
+        },
+        "snow": {
+          "depth": 182,
+          "fresh": 0,
+          "last": "21 dec"
+        },
+        "lift_names": {
+          "open": [
+            "Flégère",
+            "Index",
+            "Floria",
+            "Evettes",
+            "Chavanne",
+            "Trappe"
+          ],
+          "closed": []
+        }
+      },
+      {
+        "name": "Balme",
+        "lifts": [
+          9,
+          9
+        ],
+        "hours": "09.00–16.30",
+        "note": "Tête de Balme från kl. 10",
+        "runs": {
+          "g": {
+            "open": [],
+            "closed": 0
+          },
+          "b": {
+            "open": [
+              "Col",
+              "Arve",
+              "Liaison Balme",
+              "Retour Charamillon",
+              "Alpages",
+              "Posettes",
+              "Les Crèches",
+              "Esserts Haut",
+              "Esserts Bas"
+            ],
+            "closed": 0
+          },
+          "r": {
+            "open": [
+              "Caisets",
+              "Ecuries",
+              "Stade",
+              "Solonges Bas",
+              "Solonges Haut",
+              "Béchat",
+              "Aiguillette",
+              "Liaison Esserts",
+              "Variante Esserts",
+              "Belle Place Haut",
+              "Marmottes"
+            ],
+            "closed": 2
+          },
+          "s": {
+            "open": [
+              "Belle Place Bas"
+            ],
+            "closed": 0
+          }
+        },
+        "snow": {
+          "depth": 100,
+          "fresh": 0,
+          "last": "21 dec"
+        },
+        "lift_names": {
+          "open": [
+            "Charamillon",
+            "Vallorcine",
+            "Autannes",
+            "Tête de Balme",
+            "Aiguillette",
+            "Arve",
+            "Col",
+            "Plan des Reines",
+            "Posettes"
+          ],
+          "closed": []
+        }
+      },
+      {
+        "name": "Les Houches",
+        "lifts": [
+          11,
+          14
+        ],
+        "hours": "08.45–16.30",
+        "note": "Snöbrist på flera pister",
+        "runs": {
+          "g": {
+            "open": [
+              "Ecole",
+              "Prarion"
+            ],
+            "closed": 0
+          },
+          "b": {
+            "open": [
+              "Mont-Blanc",
+              "Chamois",
+              "La Cha",
+              "Aillouds Supérieur",
+              "Mélèzes",
+              "Piste à Léon"
+            ],
+            "closed": 4
+          },
+          "r": {
+            "open": [
+              "Bellevue",
+              "Col de Voza",
+              "Stade Chamois",
+              "Stade FIS",
+              "Stade Grand Bois",
+              "Variante Hôtel",
+              "Grand Bois"
+            ],
+            "closed": 12
+          },
+          "s": {
+            "open": [
+              "Kandahar Supérieur"
+            ],
+            "closed": 3
+          }
+        },
+        "snow": {
+          "depth": 55,
+          "fresh": 0,
+          "last": "21 dec"
+        },
+        "lift_names": {
+          "open": [
+            "Bellevue",
+            "Prarion",
+            "Mélèzes",
+            "Ecole",
+            "Kandahar",
+            "Schuss des Dames",
+            "Voza-Prarion",
+            "Grands Bois",
+            "Mont-Blanc",
+            "Col de Voza",
+            "Tapis Ecole"
+          ],
+          "closed": [
+            "Crozat",
+            "Maisonneuve",
+            "Plancerts"
+          ]
+        }
+      }
+    ]
+  },
+  "temp": {
     "lo": -7,
-    "k": -10,
-    "noll": 1350
-   },
-   {
-    "d": "2026-12-22",
-    "del": "Eftermiddag",
-    "v": "Växlande",
-    "w": 0,
-    "r": 0,
-    "s": 0,
-    "hi": -7,
-    "lo": -7,
-    "k": -7,
-    "noll": 1250
-   },
-   {
-    "d": "2026-12-22",
-    "del": "Natt",
-    "v": "Växlande",
-    "w": 5,
-    "r": 0,
-    "s": 0,
     "hi": -6,
-    "lo": -7,
-    "k": -10,
-    "noll": 750
-   },
-   {
-    "d": "2026-12-23",
-    "del": "Förmiddag",
-    "v": "Mulet",
-    "w": 10,
-    "r": 0,
-    "s": 0,
-    "hi": -5,
-    "lo": -6,
-    "k": -10,
-    "noll": 1200
-   },
-   {
-    "d": "2026-12-23",
-    "del": "Eftermiddag",
-    "v": "Växlande",
-    "w": 15,
-    "r": 0,
-    "s": 0,
-    "hi": -5,
-    "lo": -6,
-    "k": -12,
-    "noll": 1350
-   },
-   {
-    "d": "2026-12-23",
-    "del": "Natt",
-    "v": "Klart",
-    "w": 20,
-    "r": 22.5,
-    "s": 0,
-    "hi": -3,
-    "lo": -5,
-    "k": -11,
-    "noll": 800
-   },
-   {
-    "d": "2026-12-24",
-    "del": "Förmiddag",
-    "v": "Klart",
-    "w": 20,
-    "r": 22.5,
-    "s": 0,
-    "hi": 0,
-    "lo": -1,
-    "k": -6,
-    "noll": 2050
-   },
-   {
-    "d": "2026-12-24",
-    "del": "Eftermiddag",
-    "v": "Klart",
-    "w": 20,
-    "r": 45,
-    "s": 0,
-    "hi": -1,
-    "lo": -1,
-    "k": -6,
-    "noll": 2300
-   },
-   {
-    "d": "2026-12-24",
-    "del": "Natt",
-    "v": "Klart",
-    "w": 15,
-    "r": 22.5,
-    "s": 0,
-    "hi": 0,
-    "lo": -1,
-    "k": -6,
-    "noll": 2100
-   },
-   {
-    "d": "2026-12-25",
-    "del": "Förmiddag",
-    "v": "Klart",
-    "w": 15,
-    "r": 22.5,
-    "s": 0,
-    "hi": 3,
-    "lo": 1,
-    "k": -3,
-    "noll": 2750
-   },
-   {
-    "d": "2026-12-25",
-    "del": "Eftermiddag",
-    "v": "Växlande",
-    "w": 20,
-    "r": 45,
-    "s": 0,
-    "hi": 3,
-    "lo": 3,
-    "k": -1,
-    "noll": 3500
-   },
-   {
-    "d": "2026-12-25",
-    "del": "Natt",
-    "v": "Klart",
-    "w": 15,
-    "r": 45,
-    "s": 0,
-    "hi": 5,
-    "lo": 4,
-    "k": 0,
-    "noll": 3650
-   },
-   {
-    "d": "2026-12-26",
-    "del": "Förmiddag",
-    "v": "Klart",
-    "w": 5,
-    "r": 67.5,
-    "s": 0,
-    "hi": 5,
-    "lo": 5,
-    "k": 4,
-    "noll": 3750
-   },
-   {
-    "d": "2026-12-26",
-    "del": "Eftermiddag",
-    "v": "Klart",
-    "w": 5,
-    "r": 292.5,
-    "s": 0,
-    "hi": 5,
-    "lo": 3,
-    "k": 1,
-    "noll": 3600
-   },
-   {
-    "d": "2026-12-26",
-    "del": "Natt",
-    "v": "Växlande",
-    "w": 5,
-    "r": 315,
-    "s": 0,
-    "hi": 1,
-    "lo": -3,
-    "k": -7,
-    "noll": 2900
-   },
-   {
-    "d": "2026-12-27",
-    "del": "Förmiddag",
-    "v": "Växlande",
-    "w": 10,
-    "r": 315,
-    "s": 0,
-    "hi": -4,
-    "lo": -5,
-    "k": -10,
-    "noll": 1600
-   },
-   {
-    "d": "2026-12-27",
-    "del": "Eftermiddag",
-    "v": "Växlande",
-    "w": 20,
-    "r": 22.5,
-    "s": 0,
-    "hi": -6,
-    "lo": -8,
-    "k": -15,
-    "noll": 1450
-   },
-   {
-    "d": "2026-12-27",
-    "del": "Natt",
-    "v": "Klart",
-    "w": 15,
-    "r": 22.5,
-    "s": 0,
-    "hi": -5,
-    "lo": -8,
-    "k": -14,
-    "noll": 600
-   }
-  ]
- }
+    "alt": 2525
+  },
+  "tomorrow": null,
+  "rapport": {
+    "galler": "2026-12-22",
+    "snotacke": {
+      "hojder": [],
+      "skidbart": null,
+      "normalt": null,
+      "kvalitet": [
+        {
+          "var": "1 300–1 600 m",
+          "hur": "15–30 cm fuktig nysnö."
+        },
+        {
+          "var": "Över 1 600 m",
+          "hur": "30–50 cm ganska lätt nysnö på hårt underlag."
+        },
+        {
+          "var": "Nära kammar",
+          "hur": "Vindpåverkad snö."
+        }
+      ]
+    },
+    "snofall": {
+      "dagar": [
+        {
+          "d": "2026-12-22",
+          "lo": 0,
+          "hi": 0,
+          "rs": 1210,
+          "tmin": -7,
+          "tmax": -4
+        },
+        {
+          "d": "2026-12-23",
+          "lo": 0,
+          "hi": 0,
+          "rs": 1190,
+          "tmin": -7,
+          "tmax": -4
+        },
+        {
+          "d": "2026-12-24",
+          "lo": 0,
+          "hi": 0,
+          "rs": 2110,
+          "tmin": -5,
+          "tmax": 2
+        },
+        {
+          "d": "2026-12-25",
+          "lo": 0,
+          "hi": 0,
+          "rs": 3090,
+          "tmin": 3,
+          "tmax": 5
+        },
+        {
+          "d": "2026-12-26",
+          "lo": 0,
+          "hi": 0,
+          "rs": 3620,
+          "tmin": 4,
+          "tmax": 8
+        },
+        {
+          "d": "2026-12-27",
+          "lo": 4,
+          "hi": 4,
+          "rs": 1230,
+          "tmin": -7,
+          "tmax": 2
+        },
+        {
+          "d": "2026-12-28",
+          "lo": 0,
+          "hi": 0,
+          "rs": 1570,
+          "tmin": -5,
+          "tmax": -1
+        }
+      ],
+      "senaste": [
+        {
+          "omr": "Grands Montets",
+          "cm": 40,
+          "d": "2026-12-21"
+        },
+        {
+          "omr": "Flégère",
+          "cm": 27,
+          "d": "2026-12-20"
+        },
+        {
+          "omr": "Balme",
+          "cm": 15,
+          "d": "2026-12-21"
+        },
+        {
+          "omr": "Brévent",
+          "cm": 11,
+          "d": "2026-12-21"
+        },
+        {
+          "omr": "Les Houches",
+          "cm": 10,
+          "d": "2026-12-21"
+        }
+      ]
+    },
+    "lavin": {
+      "problem": [
+        {
+          "namn": "Nysnö",
+          "hojd": "Mest över 1 800 m",
+          "vader": [
+            "NV",
+            "N",
+            "O",
+            "SO"
+          ],
+          "storlek": "1–2",
+          "text": "Lätta att lösa ut nära kammar och brytningar. SO på eftermiddagen."
+        },
+        {
+          "namn": "Vindflak",
+          "hojd": "Över 1 800 m",
+          "vader": [
+            "N",
+            "NO",
+            "O",
+            "NV"
+          ],
+          "storlek": "1–2",
+          "text": "SV-vind i natt och på morgonen, NV på eftermiddagen."
+        },
+        {
+          "namn": "Svagt skikt",
+          "hojd": "Över 2 500 m i norr, 2 800 m i söder",
+          "vader": [
+            "N",
+            "NO",
+            "O",
+            "SO",
+            "S",
+            "SV",
+            "V",
+            "NV"
+          ],
+          "storlek": "upp till 3",
+          "text": "Flak ovanpå kan bli djupare och bredare."
+        },
+        {
+          "namn": "Glidskred",
+          "hojd": "Släta sluttningar",
+          "vader": [
+            "N",
+            "NO",
+            "O",
+            "SO",
+            "S",
+            "SV",
+            "V",
+            "NV"
+          ],
+          "storlek": "2",
+          "text": "Sällsynta, kan gå när som helst på gräs och hällar."
+        }
+      ],
+      "trend": "Onsdag: fortsatt betydande. Torrt med lätt NO-vind, nysnön stabiliseras."
+    },
+    "vind": {
+      "start": "2026-12-13",
+      "h4000": [
+        50,
+        60,
+        70,
+        90,
+        80,
+        80,
+        90,
+        70,
+        40,
+        10,
+        20,
+        30,
+        50,
+        70,
+        90,
+        100,
+        95,
+        80,
+        80,
+        90,
+        100,
+        80,
+        60,
+        60,
+        70,
+        80,
+        110,
+        50
+      ],
+      "h2000": [
+        15,
+        20,
+        25,
+        25,
+        25,
+        20,
+        15,
+        30,
+        5,
+        5,
+        15,
+        20,
+        20,
+        25,
+        35,
+        40,
+        20,
+        20,
+        35,
+        40,
+        50,
+        40,
+        35,
+        35,
+        40,
+        50,
+        50,
+        30
+      ],
+      "prognos": []
+    },
+    "stationer": {
+      "asof": "21 dec kl. 20.10",
+      "lista": [
+        {
+          "namn": "Chamonix",
+          "alt": 1042,
+          "temp": 0,
+          "by": 5,
+          "sno": 8
+        },
+        {
+          "namn": "Le Tour",
+          "alt": 1500,
+          "temp": -4,
+          "by": 16,
+          "sno": 92
+        },
+        {
+          "namn": "Aiguilles Rouges",
+          "alt": 2365,
+          "temp": -8,
+          "by": 11,
+          "sno": null
+        },
+        {
+          "namn": "Le Couvercle",
+          "alt": 2758,
+          "temp": -11,
+          "by": 12,
+          "sno": 187
+        },
+        {
+          "namn": "Aiguille du Midi",
+          "alt": 3845,
+          "temp": -17,
+          "by": 27,
+          "sno": null
+        }
+      ]
+    },
+    "log": [
+      {
+        "d": "2026-12-14",
+        "upper": 3,
+        "lower": 2,
+        "limit_m": 2100
+      },
+      {
+        "d": "2026-12-15",
+        "upper": 3,
+        "lower": 2,
+        "limit_m": 2600,
+        "depth": {
+          "Grands Montets": 280,
+          "Brévent": 155,
+          "Flégère": 182,
+          "Balme": 125,
+          "Les Houches": 32
+        }
+      },
+      {
+        "d": "2026-12-16",
+        "upper": 3,
+        "lower": 2,
+        "limit_m": 2000,
+        "depth": {
+          "Grands Montets": 260,
+          "Brévent": 155,
+          "Flégère": 182,
+          "Balme": 125,
+          "Les Houches": 32
+        }
+      },
+      {
+        "d": "2026-12-17",
+        "upper": 3,
+        "lower": 2,
+        "limit_m": 3000,
+        "depth": {
+          "Grands Montets": 260,
+          "Brévent": 155,
+          "Flégère": 182,
+          "Balme": 125,
+          "Les Houches": 32
+        }
+      },
+      {
+        "d": "2026-12-18",
+        "upper": 3,
+        "lower": 2,
+        "limit_m": 2800,
+        "depth": {
+          "Grands Montets": 260,
+          "Brévent": 155,
+          "Flégère": 182,
+          "Balme": 125,
+          "Les Houches": 32
+        }
+      },
+      {
+        "d": "2026-12-19",
+        "upper": null,
+        "lower": null,
+        "limit_m": null,
+        "depth": {
+          "Grands Montets": 260,
+          "Brévent": 155,
+          "Flégère": 182,
+          "Balme": 125,
+          "Les Houches": 32
+        }
+      },
+      {
+        "d": "2026-12-20",
+        "upper": 3,
+        "lower": 2,
+        "limit_m": 1800
+      },
+      {
+        "d": "2026-12-21",
+        "upper": 3,
+        "lower": 2,
+        "limit_m": 1800
+      },
+      {
+        "d": "2026-12-22",
+        "upper": 3,
+        "lower": 2,
+        "limit_m": 1800,
+        "depth": {
+          "Grands Montets": 300,
+          "Brévent": 155,
+          "Flégère": 182,
+          "Balme": 100,
+          "Les Houches": 55
+        }
+      }
+    ],
+    "kalla": "Källor: Météo-France bulletin 21 dec kl. 16 (bulletinen för 23 dec gick inte att läsa) och mätstationer 21 dec kl. 20.10, Mountain-Forecast 22 dec kl. 06.00, Compagnie du Mont-Blanc 21 dec kl. 19.14 och snödjup 22 dec, Skipass snöprognos 21 dec kl. 21.35."
+  },
+  "berg": {
+    "plats": "Le Brévent",
+    "alt": 2525,
+    "asof": "22 dec kl. 06.00",
+    "rader": [
+      {
+        "d": "2026-12-22",
+        "del": "Förmiddag",
+        "v": "Mulet",
+        "w": 10,
+        "r": 202.5,
+        "s": 0,
+        "hi": -6,
+        "lo": -7,
+        "k": -10,
+        "noll": 1350
+      },
+      {
+        "d": "2026-12-22",
+        "del": "Eftermiddag",
+        "v": "Växlande",
+        "w": 0,
+        "r": 0,
+        "s": 0,
+        "hi": -7,
+        "lo": -7,
+        "k": -7,
+        "noll": 1250
+      },
+      {
+        "d": "2026-12-22",
+        "del": "Natt",
+        "v": "Växlande",
+        "w": 5,
+        "r": 0,
+        "s": 0,
+        "hi": -6,
+        "lo": -7,
+        "k": -10,
+        "noll": 750
+      },
+      {
+        "d": "2026-12-23",
+        "del": "Förmiddag",
+        "v": "Mulet",
+        "w": 10,
+        "r": 0,
+        "s": 0,
+        "hi": -5,
+        "lo": -6,
+        "k": -10,
+        "noll": 1200
+      },
+      {
+        "d": "2026-12-23",
+        "del": "Eftermiddag",
+        "v": "Växlande",
+        "w": 15,
+        "r": 0,
+        "s": 0,
+        "hi": -5,
+        "lo": -6,
+        "k": -12,
+        "noll": 1350
+      },
+      {
+        "d": "2026-12-23",
+        "del": "Natt",
+        "v": "Klart",
+        "w": 20,
+        "r": 22.5,
+        "s": 0,
+        "hi": -3,
+        "lo": -5,
+        "k": -11,
+        "noll": 800
+      },
+      {
+        "d": "2026-12-24",
+        "del": "Förmiddag",
+        "v": "Klart",
+        "w": 20,
+        "r": 22.5,
+        "s": 0,
+        "hi": 0,
+        "lo": -1,
+        "k": -6,
+        "noll": 2050
+      },
+      {
+        "d": "2026-12-24",
+        "del": "Eftermiddag",
+        "v": "Klart",
+        "w": 20,
+        "r": 45,
+        "s": 0,
+        "hi": -1,
+        "lo": -1,
+        "k": -6,
+        "noll": 2300
+      },
+      {
+        "d": "2026-12-24",
+        "del": "Natt",
+        "v": "Klart",
+        "w": 15,
+        "r": 22.5,
+        "s": 0,
+        "hi": 0,
+        "lo": -1,
+        "k": -6,
+        "noll": 2100
+      },
+      {
+        "d": "2026-12-25",
+        "del": "Förmiddag",
+        "v": "Klart",
+        "w": 15,
+        "r": 22.5,
+        "s": 0,
+        "hi": 3,
+        "lo": 1,
+        "k": -3,
+        "noll": 2750
+      },
+      {
+        "d": "2026-12-25",
+        "del": "Eftermiddag",
+        "v": "Växlande",
+        "w": 20,
+        "r": 45,
+        "s": 0,
+        "hi": 3,
+        "lo": 3,
+        "k": -1,
+        "noll": 3500
+      },
+      {
+        "d": "2026-12-25",
+        "del": "Natt",
+        "v": "Klart",
+        "w": 15,
+        "r": 45,
+        "s": 0,
+        "hi": 5,
+        "lo": 4,
+        "k": 0,
+        "noll": 3650
+      },
+      {
+        "d": "2026-12-26",
+        "del": "Förmiddag",
+        "v": "Klart",
+        "w": 5,
+        "r": 67.5,
+        "s": 0,
+        "hi": 5,
+        "lo": 5,
+        "k": 4,
+        "noll": 3750
+      },
+      {
+        "d": "2026-12-26",
+        "del": "Eftermiddag",
+        "v": "Klart",
+        "w": 5,
+        "r": 292.5,
+        "s": 0,
+        "hi": 5,
+        "lo": 3,
+        "k": 1,
+        "noll": 3600
+      },
+      {
+        "d": "2026-12-26",
+        "del": "Natt",
+        "v": "Växlande",
+        "w": 5,
+        "r": 315,
+        "s": 0,
+        "hi": 1,
+        "lo": -3,
+        "k": -7,
+        "noll": 2900
+      },
+      {
+        "d": "2026-12-27",
+        "del": "Förmiddag",
+        "v": "Växlande",
+        "w": 10,
+        "r": 315,
+        "s": 0,
+        "hi": -4,
+        "lo": -5,
+        "k": -10,
+        "noll": 1600
+      },
+      {
+        "d": "2026-12-27",
+        "del": "Eftermiddag",
+        "v": "Växlande",
+        "w": 20,
+        "r": 22.5,
+        "s": 0,
+        "hi": -6,
+        "lo": -8,
+        "k": -15,
+        "noll": 1450
+      },
+      {
+        "d": "2026-12-27",
+        "del": "Natt",
+        "v": "Klart",
+        "w": 15,
+        "r": 22.5,
+        "s": 0,
+        "hi": -5,
+        "lo": -8,
+        "k": -14,
+        "noll": 600
+      }
+    ]
+  }
 }
