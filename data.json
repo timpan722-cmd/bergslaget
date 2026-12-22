@@ -398,7 +398,64 @@
    "senaste": []
   },
   "lavin": {
-   "problem": [],
+   "problem": [
+    {
+     "namn": "Nysnö",
+     "hojd": "Mest över 1 800 m",
+     "vader": [
+      "NV",
+      "N",
+      "O",
+      "SO"
+     ],
+     "storlek": "1–2",
+     "text": "Lätta att lösa ut nära kammar och brytningar. SO på eftermiddagen."
+    },
+    {
+     "namn": "Vindflak",
+     "hojd": "Över 1 800 m",
+     "vader": [
+      "N",
+      "NO",
+      "O",
+      "NV"
+     ],
+     "storlek": "1–2",
+     "text": "SV-vind i natt och på morgonen, NV på eftermiddagen."
+    },
+    {
+     "namn": "Svagt skikt",
+     "hojd": "Över 2 500 m i norr, 2 800 m i söder",
+     "vader": [
+      "N",
+      "NO",
+      "O",
+      "SO",
+      "S",
+      "SV",
+      "V",
+      "NV"
+     ],
+     "storlek": "upp till 3",
+     "text": "Flak ovanpå kan bli djupare och bredare."
+    },
+    {
+     "namn": "Glidskred",
+     "hojd": "Släta sluttningar",
+     "vader": [
+      "N",
+      "NO",
+      "O",
+      "SO",
+      "S",
+      "SV",
+      "V",
+      "NV"
+     ],
+     "storlek": "2",
+     "text": "Sällsynta, kan gå när som helst på gräs och hällar."
+    }
+   ],
    "trend": "Onsdag: fortsatt betydande. Torrt med lätt NO-vind, nysnön stabiliseras."
   },
   "vind": {
