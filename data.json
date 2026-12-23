@@ -1,6 +1,6 @@
 {
   "valid_date": "2026-12-23",
-  "updated": "2026-12-23T04:49:12+01:00",
+  "updated": "2026-12-23T16:58:59+01:00",
   "fresh_cm": null,
   "line": "Fin nysnö kvar, nästa snöfall runt sön",
   "where": "–",
@@ -52,7 +52,23 @@
   "rapport": {
     "galler": "2026-12-23",
     "snotacke": {
-      "hojder": [],
+      "hojder": [
+        {
+          "alt": 1500,
+          "skugga": 90,
+          "sol": 65
+        },
+        {
+          "alt": 2000,
+          "skugga": 125,
+          "sol": 115
+        },
+        {
+          "alt": 2500,
+          "skugga": 210,
+          "sol": 190
+        }
+      ],
       "skidbart": "1 300 m",
       "normalt": "Något över det normala för säsongen på alla höjder.",
       "kvalitet": [
@@ -77,18 +93,10 @@
     "snofall": {
       "dagar": [
         {
-          "d": "2026-12-23",
-          "lo": 0,
-          "hi": 0,
-          "rs": 1190,
-          "tmin": -7,
-          "tmax": -4
-        },
-        {
           "d": "2026-12-24",
           "lo": 0,
           "hi": 0,
-          "rs": 2110,
+          "rs": 2220,
           "tmin": -5,
           "tmax": 2
         },
@@ -96,41 +104,49 @@
           "d": "2026-12-25",
           "lo": 0,
           "hi": 0,
-          "rs": 3090,
-          "tmin": 3,
-          "tmax": 5
+          "rs": 2550,
+          "tmin": -2,
+          "tmax": 3
         },
         {
           "d": "2026-12-26",
           "lo": 0,
           "hi": 0,
-          "rs": 3620,
-          "tmin": 4,
-          "tmax": 8
+          "rs": 3520,
+          "tmin": 3,
+          "tmax": 6
         },
         {
           "d": "2026-12-27",
-          "lo": 4,
-          "hi": 4,
-          "rs": 1230,
-          "tmin": -7,
+          "lo": 1,
+          "hi": 1,
+          "rs": 1460,
+          "tmin": -4,
           "tmax": 2
         },
         {
           "d": "2026-12-28",
           "lo": 0,
           "hi": 0,
-          "rs": 1570,
-          "tmin": -5,
-          "tmax": -1
+          "rs": 1410,
+          "tmin": -6,
+          "tmax": -2
         },
         {
           "d": "2026-12-29",
           "lo": 0,
           "hi": 0,
-          "rs": null,
+          "rs": 1520,
           "tmin": -5,
-          "tmax": 0
+          "tmax": -2
+        },
+        {
+          "d": "2026-12-30",
+          "lo": 11,
+          "hi": 11,
+          "rs": 1360,
+          "tmin": -5,
+          "tmax": -3
         }
       ],
       "senaste": [
@@ -304,41 +320,41 @@
       ]
     },
     "stationer": {
-      "asof": "22 dec kl. 22.10",
+      "asof": "23 dec kl. 15.10",
       "lista": [
         {
           "namn": "Chamonix",
           "alt": 1042,
-          "temp": 1,
-          "by": 4,
-          "sno": 7
+          "temp": 2,
+          "by": 6,
+          "sno": 8
         },
         {
           "namn": "Le Tour",
           "alt": 1500,
-          "temp": -3,
-          "by": 16,
-          "sno": 88
+          "temp": -1,
+          "by": 18,
+          "sno": 86
         },
         {
           "namn": "Aiguilles Rouges",
           "alt": 2365,
-          "temp": -7,
+          "temp": -8,
           "by": 10,
           "sno": null
         },
         {
           "namn": "Le Couvercle",
           "alt": 2758,
-          "temp": -9,
-          "by": 5,
-          "sno": 179
+          "temp": -6,
+          "by": 12,
+          "sno": 175
         },
         {
           "namn": "Aiguille du Midi",
           "alt": 3845,
           "temp": -13,
-          "by": 10,
+          "by": 49,
           "sno": null
         }
       ]
@@ -447,7 +463,7 @@
         "limit_m": 2200
       }
     ],
-    "kalla": "Källor: Météo-France bulletin 22 dec kl. 16 (gäller 23 dec) och mätstationer 22 dec kl. 22.10, Mountain-Forecast 22 dec kl. 06.00, Skipass snöprognos 21 dec kl. 21.35. Pistrapport och snödjup gick inte att läsa i natt."
+    "kalla": "Källor: Météo-France bulletin 22 dec kl. 16 (gäller 23 dec), mätstationer 23 dec kl. 15.10, Skipass snöprognos 23 dec kl. 09.35, Mountain-Forecast 22 dec kl. 06.00. Bulletinen för 24 dec och pistrapporten gick inte att läsa."
   },
   "berg": {
     "plats": "Le Brévent",
