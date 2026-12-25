@@ -1,6 +1,6 @@
 {
   "valid_date": "2026-12-25",
-  "updated": "2026-12-25T04:48:41+01:00",
+  "updated": "2026-12-25T17:10:00+01:00",
   "fresh_cm": null,
   "line": "Mild juldag, nästa snö på söndag",
   "where": "–",
@@ -66,14 +66,6 @@
     },
     "snofall": {
       "dagar": [
-        {
-          "d": "2026-12-25",
-          "lo": 1,
-          "hi": 1,
-          "rs": 2930,
-          "tmin": -1,
-          "tmax": 4
-        },
         {
           "d": "2026-12-26",
           "lo": 0,
@@ -458,7 +450,7 @@
         "limit_m": 2000
       }
     ],
-    "kalla": "Källor: Météo-France bulletin 24 dec kl. 16 (gäller 25 dec), mätstationer chamonix.com 24 dec kl. 18.10, Skipass snöprognos 24 dec kl. 21.35. Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
+    "kalla": "Källor: Météo-France bulletin 24 dec kl. 16 (gäller 25 dec; bulletinen för 26 dec gick inte att läsa), mätstationer chamonix.com 24 dec kl. 18.10, Skipass snöprognos 24 dec kl. 21.35. Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
   },
   "berg": {
     "plats": "Le Brévent",
