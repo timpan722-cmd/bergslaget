@@ -1,18 +1,18 @@
 {
-  "valid_date": "2026-12-25",
-  "updated": "2026-12-25T17:10:00+01:00",
+  "valid_date": "2026-12-26",
+  "updated": "2026-12-26T04:58:00+01:00",
   "fresh_cm": null,
-  "line": "Mild juldag, nästa snö på söndag",
+  "line": "Lavinbulletinen saknas i dag.",
   "where": "–",
-  "where_note": "Pistrapporten saknas",
+  "where_note": "Läs bulletinen först",
   "days": [],
   "avalanche": {
-    "upper": 3,
-    "lower": 2,
-    "limit_m": 2000,
-    "problem": "Vindflak i nysnön över 2 000 m, alla väderstreck; blöta skred."
+    "upper": null,
+    "lower": null,
+    "limit_m": null,
+    "problem": null
   },
-  "sources": "Météo-France, chamonix.com, Skipass",
+  "sources": "chamonix.com (mätstationer), Skipass",
   "pistes": {
     "asof": "21 dec kl. 19.14",
     "areas": []
@@ -113,6 +113,14 @@
           "rs": 830,
           "tmin": -12,
           "tmax": -6
+        },
+        {
+          "d": "2027-01-01",
+          "lo": 3,
+          "hi": 3,
+          "rs": 440,
+          "tmin": -12,
+          "tmax": -9
         }
       ],
       "senaste": [
@@ -144,73 +152,8 @@
       ]
     },
     "lavin": {
-      "problem": [
-        {
-          "namn": "Vindflak",
-          "hojd": "Över 2 000 m",
-          "vader": [
-            "N",
-            "NO",
-            "O",
-            "SO",
-            "S",
-            "SV",
-            "V",
-            "NV"
-          ],
-          "storlek": "1–2",
-          "text": "Lätta att lösa ut över 2 400 m, nordvind bygger flak långt från kammar."
-        },
-        {
-          "namn": "Svagt skikt",
-          "hojd": "Över 2 500 m i norr, 2 800 m i söder",
-          "vader": [
-            "N",
-            "NO",
-            "O",
-            "SO",
-            "S",
-            "SV",
-            "V",
-            "NV"
-          ],
-          "storlek": "3",
-          "text": "Svåra men möjliga att lösa ut, gärna i kedja."
-        },
-        {
-          "namn": "Blötsnöskred",
-          "hojd": "Under 2 000 m, 2 000–2 400 m i O–S–V",
-          "vader": [
-            "N",
-            "NO",
-            "O",
-            "SO",
-            "S",
-            "SV",
-            "V",
-            "NV"
-          ],
-          "storlek": "1–2",
-          "text": "Allt fler spontana skred i nysnön under dagen."
-        },
-        {
-          "namn": "Glidskred",
-          "hojd": "1 600–2 400 m, släta sluttningar",
-          "vader": [
-            "N",
-            "NO",
-            "O",
-            "SO",
-            "S",
-            "SV",
-            "V",
-            "NV"
-          ],
-          "storlek": "2, sällan 3",
-          "text": "Kan gå när som helst på gräs och hällar."
-        }
-      ],
-      "trend": "Lördag: fortsatt betydande men något lägre; flak högt upp och mycket blötsnöaktivitet."
+      "problem": [],
+      "trend": "Ingen lavinbulletin för i dag kunde läsas."
     },
     "vind": {
       "start": "2026-12-18",
@@ -302,35 +245,42 @@
       ]
     },
     "stationer": {
-      "asof": "24 dec kl. 18.10",
+      "asof": "25 dec kl. 18.10",
       "lista": [
         {
           "namn": "Chamonix",
           "alt": 1042,
-          "temp": 1,
+          "temp": 3,
           "by": 10,
           "sno": 9
         },
         {
           "namn": "Le Tour",
           "alt": 1500,
-          "temp": 4,
-          "by": 12,
-          "sno": 83
+          "temp": 8,
+          "by": 18,
+          "sno": 77
         },
         {
           "namn": "Aiguilles Rouges",
           "alt": 2365,
-          "temp": 2,
-          "by": 11,
+          "temp": 5,
+          "by": 54,
           "sno": null
         },
         {
           "namn": "Le Couvercle",
           "alt": 2758,
-          "temp": -2,
-          "by": 57,
-          "sno": 177
+          "temp": 2,
+          "by": 35,
+          "sno": 168
+        },
+        {
+          "namn": "Aiguille du Midi",
+          "alt": 3845,
+          "temp": -6,
+          "by": 75,
+          "sno": null
         }
       ]
     },
@@ -448,9 +398,15 @@
         "upper": 3,
         "lower": 2,
         "limit_m": 2000
+      },
+      {
+        "d": "2026-12-26",
+        "upper": null,
+        "lower": null,
+        "limit_m": null
       }
     ],
-    "kalla": "Källor: Météo-France bulletin 24 dec kl. 16 (gäller 25 dec; bulletinen för 26 dec gick inte att läsa), mätstationer chamonix.com 24 dec kl. 18.10, Skipass snöprognos 24 dec kl. 21.35. Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
+    "kalla": "Källor: mätstationer chamonix.com 25 dec kl. 18.10, Skipass snöprognos 24 dec kl. 21.35, snötäcke ur Météo-France bulletin 24 dec kl. 16. Bulletinen för 26 dec, Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
   },
   "berg": {
     "plats": "Le Brévent",
