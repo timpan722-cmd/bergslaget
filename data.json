@@ -1,18 +1,18 @@
 {
-  "valid_date": "2026-12-26",
-  "updated": "2026-12-26T17:05:00+01:00",
+  "valid_date": "2026-12-27",
+  "updated": "2026-12-27T04:48:00+01:00",
   "fresh_cm": null,
-  "line": "Lavinbulletinen saknas i dag.",
-  "where": "–",
-  "where_note": "Läs bulletinen först",
+  "line": "Ny snö väntas till nyårsafton!",
+  "where": "Flégère",
+  "where_note": "Mest snö bland öppna",
   "days": [],
   "avalanche": {
-    "upper": null,
-    "lower": null,
-    "limit_m": null,
-    "problem": null
+    "upper": 2,
+    "lower": 1,
+    "limit_m": 2000,
+    "problem": "Vindflak över 2 200 m i norr, 3 000 m i söder. Glidskred möjliga."
   },
-  "sources": "Météo-France, chamonix.com, Skipass",
+  "sources": "Météo-France (via chamonix.com), chamonix.com, Skipass",
   "pistes": {
     "asof": "21 dec kl. 19.14",
     "areas": []
@@ -22,33 +22,7 @@
     "hi": null,
     "alt": 2525
   },
-  "tomorrow": {
-    "valid_date": "2026-12-27",
-    "title": "lite nysnö och blåst",
-    "text": "Lite snö på morgonen, mulet senare. Färska vindflak över 2 200 m.",
-    "fresh": {
-      "lo": 2,
-      "hi": 4
-    },
-    "where": "Flégère",
-    "where_note": "Mest snö bland öppna",
-    "wind": {
-      "alt": 2000,
-      "am": 25,
-      "pm": 30
-    },
-    "temp": {
-      "lo": null,
-      "hi": null,
-      "alt": 2525
-    },
-    "avalanche": {
-      "upper": 2,
-      "lower": 1,
-      "limit_m": 2000,
-      "problem": "Vindflak över 2 200 m i norr, 3 000 m i söder. Glidskred möjliga."
-    }
-  },
+  "tomorrow": null,
   "rapport": {
     "galler": "2026-12-27",
     "snotacke": {
@@ -483,7 +457,7 @@
         "limit_m": 2000
       }
     ],
-    "kalla": "Källor: Météo-France bulletin 26 dec kl. 16 (gäller 27 dec; nysnö 2–4 cm därifrån), mätstationer chamonix.com 26 dec kl. 12.10, Skipass snöprognos 26 dec kl. 09.35. Bulletinen för 26 dec, Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
+    "kalla": "Källor: Météo-France bulletin 26 dec kl. 16 (gäller 27 dec), mätstationer chamonix.com 26 dec kl. 12.10, Skipass snöprognos 26 dec kl. 09.35. Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
   },
   "berg": {
     "plats": "Le Brévent",
