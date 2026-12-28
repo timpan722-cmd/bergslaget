@@ -1,6 +1,6 @@
 {
   "valid_date": "2026-12-28",
-  "updated": "2026-12-28T04:48:18+01:00",
+  "updated": "2026-12-28T17:30:00+01:00",
   "fresh_cm": null,
   "line": "Ny snö väntas till nyårsafton!",
   "where": "–",
@@ -22,9 +22,35 @@
     "hi": null,
     "alt": 2525
   },
-  "tomorrow": null,
+  "tomorrow": {
+    "valid_date": "2026-12-29",
+    "title": "soligt och milt i backen",
+    "text": "Sol, svag vind och milt, nollgräns 2 700 m. Skare på morgonen, flak högt upp.",
+    "fresh": {
+      "lo": null,
+      "hi": null
+    },
+    "where": "–",
+    "where_note": "Pistrapport saknas",
+    "wind": {
+      "alt": 2000,
+      "am": 5,
+      "pm": 5
+    },
+    "temp": {
+      "lo": null,
+      "hi": null,
+      "alt": 2525
+    },
+    "avalanche": {
+      "upper": 2,
+      "lower": 1,
+      "limit_m": 2100,
+      "problem": "Vindflak över 2 100 m i V/N/O, 2 600 m i S. Glidskred möjliga."
+    }
+  },
   "rapport": {
-    "galler": "2026-12-28",
+    "galler": "2026-12-29",
     "snotacke": {
       "hojder": [
         {
@@ -51,8 +77,12 @@
           "hur": "Tunn skare på morgonen över blöt grund, mjuknar."
         },
         {
-          "var": "Över 2 000 m (N), 3 000 m (S)",
+          "var": "2 000–3 000 m (N)",
           "hur": "Kall vindpackad snö, 10–20 cm lös, lätt i skyddade skålar."
+        },
+        {
+          "var": "Över 3 000 m",
+          "hur": "Vindpackad och blåst, ofta mycket hård eller isig."
         },
         {
           "var": "Kammar",
@@ -63,95 +93,69 @@
     "snofall": {
       "dagar": [
         {
-          "d": "2026-12-28",
-          "lo": 0,
-          "hi": 0,
-          "rs": 1700,
-          "tmin": -6,
-          "tmax": 0
-        },
-        {
           "d": "2026-12-29",
           "lo": 0,
           "hi": 0,
-          "rs": 1600,
+          "rs": 1670,
           "tmin": -5,
           "tmax": -1
         },
         {
           "d": "2026-12-30",
-          "lo": 0,
-          "hi": 0,
-          "rs": 1980,
-          "tmin": -2,
-          "tmax": 1
+          "lo": 1,
+          "hi": 1,
+          "rs": 2190,
+          "tmin": -3,
+          "tmax": 2
         },
         {
           "d": "2026-12-31",
-          "lo": 21,
-          "hi": 21,
-          "rs": 1110,
+          "lo": 25,
+          "hi": 25,
+          "rs": 1050,
+          "tmin": -9,
+          "tmax": -2
+        },
+        {
+          "d": "2027-01-01",
+          "lo": 24,
+          "hi": 24,
+          "rs": 740,
+          "tmin": -9,
+          "tmax": -4
+        },
+        {
+          "d": "2027-01-02",
+          "lo": 40,
+          "hi": 40,
+          "rs": 1150,
           "tmin": -8,
           "tmax": -3
         },
         {
-          "d": "2027-01-01",
+          "d": "2027-01-03",
           "lo": 9,
           "hi": 9,
-          "rs": 550,
-          "tmin": -11,
+          "rs": 570,
+          "tmin": -12,
           "tmax": -8
         },
         {
-          "d": "2027-01-02",
-          "lo": 14,
-          "hi": 14,
-          "rs": 1020,
-          "tmin": -12,
-          "tmax": -2
-        },
-        {
-          "d": "2027-01-03",
-          "lo": 38,
-          "hi": 38,
-          "rs": 1580,
-          "tmin": -2,
-          "tmax": 0
+          "d": "2027-01-04",
+          "lo": 1,
+          "hi": 1,
+          "rs": 1050,
+          "tmin": -10,
+          "tmax": -5
         }
       ],
-      "senaste": [
-        {
-          "omr": "Grands Montets",
-          "cm": 40,
-          "d": "2026-12-21"
-        },
-        {
-          "omr": "Flégère",
-          "cm": 27,
-          "d": "2026-12-20"
-        },
-        {
-          "omr": "Balme",
-          "cm": 15,
-          "d": "2026-12-21"
-        },
-        {
-          "omr": "Brévent",
-          "cm": 11,
-          "d": "2026-12-21"
-        },
-        {
-          "omr": "Les Houches",
-          "cm": 10,
-          "d": "2026-12-21"
-        }
-      ]
+      "senaste": []
     },
     "lavin": {
       "problem": [
         {
           "namn": "Vindflak",
-          "hojd": "Över 2 000 m i O, N, V; 2 600 m i S",
+          "hojd": "Över 2 100 m i V, N, O; 2 600 m i S",
           "vader": [
             "N",
             "NO",
@@ -163,7 +167,7 @@
             "NV"
           ],
           "storlek": "1–2",
-          "text": "Nya och växande flak av väst–nordvind, även långt från kammar."
+          "text": "Några flak i vindpåverkad snö, ibland långt från kammar."
         },
         {
           "namn": "Svagt skikt",
@@ -198,15 +202,11 @@
           "text": "Kan gå när som helst på gräs och hällar."
         }
       ],
-      "trend": "Tisdag: oförändrad begränsad risk, flak fortsatt reaktiva och glidskred möjliga."
+      "trend": "Onsdag: begränsad risk, västvind ger nya flak och risken ökar något högt upp."
     },
     "vind": {
-      "start": "2026-12-21",
+      "start": "2026-12-22",
       "h2000": [
-        25,
-        25,
-        20,
-        20,
         40,
         30,
         20,
@@ -230,13 +230,13 @@
         25,
         25,
         30,
+        20,
+        20,
+        20,
+        10,
         20
       ],
       "h4000": [
-        40,
-        50,
-        40,
-        30,
         30,
         40,
         30,
@@ -260,71 +260,75 @@
         80,
         80,
         100,
-        100
+        100,
+        90,
+        100,
+        70,
+        60
       ],
       "prognos": [
         {
           "namn": "Natt",
-          "h2000": 20,
-          "h4000": 90,
-          "noll": 2000
+          "h2000": 10,
+          "h4000": 45,
+          "noll": 2600
         },
         {
           "namn": "Morgon",
-          "h2000": 15,
-          "h4000": 90,
-          "noll": 2200
+          "h2000": 5,
+          "h4000": 40,
+          "noll": 2700
         },
         {
           "namn": "Eftermiddag",
-          "h2000": 15,
-          "h4000": 80,
-          "noll": 2200
+          "h2000": 5,
+          "h4000": 45,
+          "noll": 2700
         },
         {
           "namn": "Kväll",
-          "h2000": 10,
-          "h4000": 60,
-          "noll": 2500
+          "h2000": 15,
+          "h4000": 55,
+          "noll": 2700
         }
       ]
     },
     "stationer": {
-      "asof": "27 dec kl. 07.10",
+      "asof": "28 dec kl. 10.10",
       "lista": [
         {
           "namn": "Chamonix",
           "alt": 1042,
-          "temp": -1,
-          "by": 12,
-          "sno": 8
+          "temp": 1,
+          "by": 9,
+          "sno": 9
         },
         {
           "namn": "Le Tour",
           "alt": 1500,
-          "temp": 3,
-          "by": 21,
+          "temp": 1,
+          "by": 12,
           "sno": 66
         },
         {
           "namn": "Aiguilles Rouges",
           "alt": 2365,
-          "temp": -3,
-          "by": 51,
+          "temp": 1,
+          "by": 20,
           "sno": null
         },
         {
           "namn": "Le Couvercle",
           "alt": 2758,
-          "temp": -4,
-          "by": 39,
-          "sno": 163
+          "temp": -2,
+          "by": 26,
+          "sno": 192
         },
         {
           "namn": "Aiguille du Midi",
           "alt": 3845,
-          "temp": -11,
-          "by": 86,
+          "temp": -9,
+          "by": 52,
           "sno": null
         }
       ]
@@ -461,9 +465,15 @@
         "upper": 2,
         "lower": 1,
         "limit_m": 2000
+      },
+      {
+        "d": "2026-12-29",
+        "upper": 2,
+        "lower": 1,
+        "limit_m": 2100
       }
     ],
-    "kalla": "Källor: Météo-France bulletin 27 dec kl. 16 (gäller 28 dec), Skipass snöprognos 27 dec kl. 09.35 (1 972 m), mätstationer chamonix.com 27 dec kl. 07.10. Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
+    "kalla": "Källor: Météo-France bulletin 28 dec kl. 16 (gäller 29 dec), Skipass snöprognos 27 dec kl. 21.35 (1 972 m), mätstationer chamonix.com 28 dec kl. 10.10. Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
   },
   "berg": {
     "plats": "Le Brévent",
