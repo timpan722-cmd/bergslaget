@@ -1,6 +1,6 @@
 {
   "valid_date": "2026-12-29",
-  "updated": "2026-12-29T04:50:00+01:00",
+  "updated": "2026-12-29T17:08:27+01:00",
   "fresh_cm": null,
   "line": "Ny snö väntas till nyårsafton!",
   "where": "–",
@@ -268,41 +268,41 @@
       ]
     },
     "stationer": {
-      "asof": "28 dec kl. 10.10",
+      "asof": "29 dec kl. 11.10",
       "lista": [
         {
           "namn": "Chamonix",
           "alt": 1042,
-          "temp": 1,
-          "by": 9,
-          "sno": 9
+          "temp": -3,
+          "by": 5,
+          "sno": 8
         },
         {
           "namn": "Le Tour",
           "alt": 1500,
-          "temp": 1,
-          "by": 12,
-          "sno": 66
+          "temp": -4,
+          "by": 13,
+          "sno": 67
         },
         {
           "namn": "Aiguilles Rouges",
           "alt": 2365,
-          "temp": 1,
-          "by": 20,
+          "temp": 2,
+          "by": 9,
           "sno": null
         },
         {
           "namn": "Le Couvercle",
           "alt": 2758,
-          "temp": -2,
-          "by": 26,
-          "sno": 192
+          "temp": 3,
+          "by": 5,
+          "sno": 183
         },
         {
           "namn": "Aiguille du Midi",
           "alt": 3845,
-          "temp": -9,
-          "by": 52,
+          "temp": -6,
+          "by": 41,
           "sno": null
         }
       ]
@@ -447,7 +447,7 @@
         "limit_m": 2100
       }
     ],
-    "kalla": "Källor: Météo-France bulletin 28 dec kl. 16 (gäller 29 dec), Skipass snöprognos 27 dec kl. 21.35 (1 972 m), mätstationer chamonix.com 28 dec kl. 10.10. Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
+    "kalla": "Källor: Météo-France bulletin 28 dec kl. 16 (gäller 29 dec; bulletinen för 30 dec gick inte att läsa), Skipass snöprognos 27 dec kl. 21.35 (1 972 m), mätstationer chamonix.com 29 dec kl. 11.10. Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
   },
   "berg": {
     "plats": "Le Brévent",
