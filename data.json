@@ -1,6 +1,6 @@
 {
-  "valid_date": "2026-12-28",
-  "updated": "2026-12-28T17:30:00+01:00",
+  "valid_date": "2026-12-29",
+  "updated": "2026-12-29T04:50:00+01:00",
   "fresh_cm": null,
   "line": "Ny snö väntas till nyårsafton!",
   "where": "–",
@@ -9,8 +9,8 @@
   "avalanche": {
     "upper": 2,
     "lower": 1,
-    "limit_m": 2000,
-    "problem": "Vindflak över 2 000 m i N/O/V, 2 600 m i S. Glidskred möjliga."
+    "limit_m": 2100,
+    "problem": "Vindflak över 2 100 m i V/N/O, 2 600 m i S. Glidskred möjliga."
   },
   "sources": "Météo-France (via chamonix.com), chamonix.com, Skipass",
   "pistes": {
@@ -22,33 +22,7 @@
     "hi": null,
     "alt": 2525
   },
-  "tomorrow": {
-    "valid_date": "2026-12-29",
-    "title": "soligt och milt i backen",
-    "text": "Sol, svag vind och milt, nollgräns 2 700 m. Skare på morgonen, flak högt upp.",
-    "fresh": {
-      "lo": null,
-      "hi": null
-    },
-    "where": "–",
-    "where_note": "Pistrapport saknas",
-    "wind": {
-      "alt": 2000,
-      "am": 5,
-      "pm": 5
-    },
-    "temp": {
-      "lo": null,
-      "hi": null,
-      "alt": 2525
-    },
-    "avalanche": {
-      "upper": 2,
-      "lower": 1,
-      "limit_m": 2100,
-      "problem": "Vindflak över 2 100 m i V/N/O, 2 600 m i S. Glidskred möjliga."
-    }
-  },
+  "tomorrow": null,
   "rapport": {
     "galler": "2026-12-29",
     "snotacke": {
