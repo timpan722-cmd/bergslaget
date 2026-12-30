@@ -1,16 +1,16 @@
 {
-  "valid_date": "2026-12-29",
-  "updated": "2026-12-29T17:08:27+01:00",
+  "valid_date": "2026-12-30",
+  "updated": "2026-12-30T04:48:40+01:00",
   "fresh_cm": null,
-  "line": "Ny snö väntas till nyårsafton!",
+  "line": "Snö i kväll – rejält till nyår!",
   "where": "–",
   "where_note": "Pistrapport saknas",
   "days": [],
   "avalanche": {
     "upper": 2,
-    "lower": 1,
-    "limit_m": 2100,
-    "problem": "Vindflak över 2 100 m i V/N/O, 2 600 m i S. Glidskred möjliga."
+    "lower": 2,
+    "limit_m": null,
+    "problem": "Vindflak över 2 000 m i V/N/O. Glidskred 1 700–2 200 m."
   },
   "sources": "Météo-France (via chamonix.com), chamonix.com, Skipass",
   "pistes": {
@@ -24,7 +24,7 @@
   },
   "tomorrow": null,
   "rapport": {
-    "galler": "2026-12-29",
+    "galler": "2026-12-30",
     "snotacke": {
       "hojder": [
         {
@@ -47,80 +47,80 @@
       "normalt": "Normalt för säsongen på alla höjder.",
       "kvalitet": [
         {
-          "var": "Under 2 000 m (N), 3 000 m (S)",
-          "hur": "Tunn skare på morgonen över blöt grund, mjuknar."
+          "var": "Under 2 000 m",
+          "hur": "Skör skare i sol, lite nysnö på hård grund i skugga."
         },
         {
-          "var": "2 000–3 000 m (N)",
-          "hur": "Kall vindpackad snö, 10–20 cm lös, lätt i skyddade skålar."
+          "var": "Över 2 000 m (N)",
+          "hur": "Lös på 10–20 cm, ofta vindpackad."
         },
         {
-          "var": "Över 3 000 m",
-          "hur": "Vindpackad och blåst, ofta mycket hård eller isig."
+          "var": "Över 2 000 m (S)",
+          "hur": "Tunn skör skare."
         },
         {
-          "var": "Kammar",
-          "hur": "Blåsta, hård snö högt upp."
+          "var": "Toppar",
+          "hur": "Ofta mycket hård, ibland isig."
         }
       ]
     },
     "snofall": {
       "dagar": [
         {
-          "d": "2026-12-29",
-          "lo": 0,
-          "hi": 0,
-          "rs": 1670,
-          "tmin": -5,
-          "tmax": -1
-        },
-        {
           "d": "2026-12-30",
           "lo": 1,
           "hi": 1,
-          "rs": 2190,
+          "rs": 2320,
           "tmin": -3,
           "tmax": 2
         },
         {
           "d": "2026-12-31",
-          "lo": 25,
-          "hi": 25,
-          "rs": 1050,
-          "tmin": -9,
+          "lo": 33,
+          "hi": 33,
+          "rs": 1100,
+          "tmin": -8,
           "tmax": -2
         },
         {
           "d": "2027-01-01",
-          "lo": 24,
-          "hi": 24,
-          "rs": 740,
+          "lo": 25,
+          "hi": 25,
+          "rs": 650,
           "tmin": -9,
-          "tmax": -4
-        },
-        {
-          "d": "2027-01-02",
-          "lo": 40,
-          "hi": 40,
-          "rs": 1150,
-          "tmin": -8,
           "tmax": -3
         },
         {
+          "d": "2027-01-02",
+          "lo": 88,
+          "hi": 88,
+          "rs": 1530,
+          "tmin": -3,
+          "tmax": -1
+        },
+        {
           "d": "2027-01-03",
-          "lo": 9,
-          "hi": 9,
-          "rs": 570,
-          "tmin": -12,
-          "tmax": -8
+          "lo": 35,
+          "hi": 35,
+          "rs": 480,
+          "tmin": -11,
+          "tmax": -2
         },
         {
           "d": "2027-01-04",
-          "lo": 1,
-          "hi": 1,
-          "rs": 1050,
-          "tmin": -10,
-          "tmax": -5
+          "lo": 0,
+          "hi": 0,
+          "rs": 660,
+          "tmin": -12,
+          "tmax": -7
+        },
+        {
+          "d": "2027-01-05",
+          "lo": 19,
+          "hi": 19,
+          "rs": 1370,
+          "tmin": -6,
+          "tmax": -3
         }
       ],
       "senaste": []
@@ -129,39 +129,18 @@
       "problem": [
         {
           "namn": "Vindflak",
-          "hojd": "Över 2 100 m i V, N, O; 2 600 m i S",
+          "hojd": "Över 2 000 m",
           "vader": [
-            "N",
-            "NO",
-            "O",
-            "SO",
-            "S",
-            "SV",
             "V",
-            "NV"
+            "N",
+            "O"
           ],
           "storlek": "1–2",
-          "text": "Några flak i vindpåverkad snö, ibland långt från kammar."
-        },
-        {
-          "namn": "Svagt skikt",
-          "hojd": "Över 2 500 m",
-          "vader": [
-            "N",
-            "NO",
-            "O",
-            "SO",
-            "S",
-            "SV",
-            "V",
-            "NV"
-          ],
-          "storlek": "3",
-          "text": "Begravt svagt skikt kan ge större och bredare skred."
+          "text": "Lätta att utlösa; över 2 500 m kan svagt skikt ge storlek 3."
         },
         {
           "namn": "Glidskred",
-          "hojd": "1 700–2 400 m, släta sluttningar",
+          "hojd": "1 700–2 200 m",
           "vader": [
             "N",
             "NO",
@@ -173,18 +152,41 @@
             "NV"
           ],
           "storlek": "2, sällan 3",
-          "text": "Kan gå när som helst på gräs och hällar."
+          "text": "Kan gå när som helst på branta släta sluttningar."
+        },
+        {
+          "namn": "Blöta skred",
+          "hojd": "Under 1 800 m",
+          "vader": [
+            "NV",
+            "N",
+            "NO"
+          ],
+          "storlek": "1–2",
+          "text": "Spontana skred när snön blir allt blötare."
+        },
+        {
+          "namn": "Nysnö",
+          "hojd": "Över 1 800 m",
+          "vader": [
+            "N",
+            "NO",
+            "O",
+            "SO",
+            "S",
+            "SV",
+            "V",
+            "NV"
+          ],
+          "storlek": "1",
+          "text": "Små flak och skred i 3–5 cm ny snö sent i kväll."
         }
       ],
-      "trend": "Onsdag: begränsad risk, västvind ger nya flak och risken ökar något högt upp."
+      "trend": "Torsdag: snöfall och hård vind ger nya instabiliteter, risken ökar till 3 (påtaglig)."
     },
     "vind": {
-      "start": "2026-12-22",
+      "start": "2026-12-23",
       "h2000": [
-        40,
-        30,
-        20,
-        10,
         5,
         10,
         20,
@@ -208,13 +210,13 @@
         20,
         20,
         10,
-        20
+        20,
+        10,
+        5,
+        10,
+        15
       ],
       "h4000": [
-        30,
-        40,
-        30,
-        20,
         30,
         30,
         70,
@@ -238,32 +240,36 @@
         90,
         100,
         70,
+        60,
+        45,
+        40,
+        45,
         60
       ],
       "prognos": [
         {
           "namn": "Natt",
-          "h2000": 10,
-          "h4000": 45,
-          "noll": 2600
+          "h2000": 25,
+          "h4000": 70,
+          "noll": 2700
         },
         {
           "namn": "Morgon",
-          "h2000": 5,
-          "h4000": 40,
-          "noll": 2700
+          "h2000": 35,
+          "h4000": 60,
+          "noll": 2800
         },
         {
           "namn": "Eftermiddag",
-          "h2000": 5,
-          "h4000": 45,
-          "noll": 2700
+          "h2000": 50,
+          "h4000": 80,
+          "noll": 2600
         },
         {
           "namn": "Kväll",
-          "h2000": 15,
-          "h4000": 55,
-          "noll": 2700
+          "h2000": 70,
+          "h4000": 80,
+          "noll": 2000
         }
       ]
     },
@@ -445,9 +451,15 @@
         "upper": 2,
         "lower": 1,
         "limit_m": 2100
+      },
+      {
+        "d": "2026-12-30",
+        "upper": 2,
+        "lower": 2,
+        "limit_m": null
       }
     ],
-    "kalla": "Källor: Météo-France bulletin 28 dec kl. 16 (gäller 29 dec; bulletinen för 30 dec gick inte att läsa), Skipass snöprognos 27 dec kl. 21.35 (1 972 m), mätstationer chamonix.com 29 dec kl. 11.10. Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
+    "kalla": "Källor: Météo-France bulletin 29 dec kl. 16 (gäller 30 dec), Skipass snöprognos 29 dec kl. 09.35 (1 972 m), mätstationer chamonix.com 29 dec kl. 11.10. Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
   },
   "berg": {
     "plats": "Le Brévent",
