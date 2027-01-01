@@ -1,16 +1,16 @@
 {
-  "valid_date": "2026-12-31",
-  "updated": "2026-12-31T17:20:00+01:00",
+  "valid_date": "2027-01-01",
+  "updated": "2027-01-01T04:55:00+01:00",
   "fresh_cm": null,
-  "line": "Nysnö i natt – och mer på nyårsdagen!",
+  "line": "Storm och massor av nysnö i dag!",
   "where": "–",
   "where_note": "Pistrapport saknas",
   "days": [],
   "avalanche": {
-    "upper": 3,
-    "lower": 2,
-    "limit_m": 1800,
-    "problem": "Vindflak i nysnö över 1 800 m. Gammalt svagt skikt över 2 500 m (N)."
+    "upper": 4,
+    "lower": 4,
+    "limit_m": null,
+    "problem": "Nysnöflak på alla sidor, värst N–O. Fara 3 stiger till 4 under dagen."
   },
   "sources": "Météo-France (via chamonix.com), chamonix.com, Skipass",
   "pistes": {
@@ -24,39 +24,39 @@
   },
   "tomorrow": null,
   "rapport": {
-    "galler": "2026-12-31",
+    "galler": "2027-01-01",
     "snotacke": {
       "hojder": [
         {
           "alt": 1500,
-          "skugga": 60,
-          "sol": 45
+          "skugga": 70,
+          "sol": 55
         },
         {
           "alt": 2000,
-          "skugga": 110,
-          "sol": 100
+          "skugga": 120,
+          "sol": 110
         },
         {
           "alt": 2500,
-          "skugga": 200,
-          "sol": 180
+          "skugga": 210,
+          "sol": 190
         }
       ],
       "skidbart": "1 300–1 400 m",
       "normalt": "Normalt för säsongen på alla höjder.",
       "kvalitet": [
         {
-          "var": "1 300–1 800 m",
-          "hur": "3–10 cm blöt nysnö på morgonen."
-        },
-        {
-          "var": "Över 1 800 m",
-          "hur": "10–20 cm nysnö, allt mer vindpackad mot kammarna."
+          "var": "Över 1 400 m",
+          "hur": "40–50 cm mycket vindpåverkad nysnö på morgonen."
         },
         {
           "var": "Under dagen",
-          "hur": "10–15 cm till över 1 400 m."
+          "hur": "30–40 cm till mellan kl. 06 och midnatt."
+        },
+        {
+          "var": "Kammar",
+          "hur": "Stora snöhängen och drivor."
         }
       ]
     },
@@ -125,10 +125,19 @@
       "problem": [
         {
           "namn": "Vindflak",
-          "hojd": "Över 1 800 m",
-          "vader": [],
-          "storlek": "1–2",
-          "text": "Lätta att utlösa, allt fler under dagen, ibland långt från kammar."
+          "hojd": "Alla höjder",
+          "vader": [
+            "N",
+            "NO",
+            "O",
+            "SO",
+            "S",
+            "SV",
+            "V",
+            "NV"
+          ],
+          "storlek": "2–3",
+          "text": "Många lättutlösta flak, tjockare under dagen, flest i N–O-läsidor."
         },
         {
           "namn": "Svagt skikt",
@@ -148,23 +157,20 @@
         },
         {
           "namn": "Nysnö",
-          "hojd": "Över 1 800 m",
+          "hojd": "Alla höjder",
           "vader": [
+            "V",
             "SV"
           ],
-          "storlek": "1–2",
-          "text": "Spontana skred under snöfallen i natt, i morgon och i kväll."
+          "storlek": "2–3",
+          "text": "Spontana skred ökar under snöfallet, sent ev. med pudermoln."
         }
       ],
-      "trend": "Fredag: nytt snöfall med mycket hård vind ger fler och större flak, risken stannar på 3 (påtaglig)."
+      "trend": "Lördag: snöfall till söndag morgon (30–40 cm), vinden avtar, risken 4 (stor)."
     },
     "vind": {
-      "start": "2026-12-24",
+      "start": "2026-12-25",
       "h2000": [
-        30,
-        40,
-        40,
-        40,
         40,
         35,
         45,
@@ -188,13 +194,13 @@
         25,
         40,
         50,
+        60,
+        60,
+        70,
+        40,
         60
       ],
       "h4000": [
-        80,
-        100,
-        100,
-        110,
         120,
         110,
         100,
@@ -218,32 +224,36 @@
         70,
         65,
         80,
-        100
+        100,
+        90,
+        100,
+        80,
+        90
       ],
       "prognos": [
         {
           "namn": "Natt",
           "h2000": 60,
-          "h4000": 90,
-          "noll": 1700
+          "h4000": 100,
+          "noll": 900
         },
         {
           "namn": "Morgon",
-          "h2000": 70,
+          "h2000": 60,
           "h4000": 100,
-          "noll": 1400
+          "noll": 1100
         },
         {
           "namn": "Eftermiddag",
-          "h2000": 40,
-          "h4000": 70,
-          "noll": 1200
+          "h2000": 100,
+          "h4000": 130,
+          "noll": 1500
         },
         {
           "namn": "Kväll",
-          "h2000": 50,
-          "h4000": 80,
-          "noll": 1000
+          "h2000": 100,
+          "h4000": 160,
+          "noll": 1600
         }
       ]
     },
@@ -437,9 +447,15 @@
         "upper": 3,
         "lower": 2,
         "limit_m": 1800
+      },
+      {
+        "d": "2027-01-01",
+        "upper": 4,
+        "lower": 4,
+        "limit_m": null
       }
     ],
-    "kalla": "Källor: Météo-France bulletin 30 dec kl. 16 (gäller 31 dec; bulletinen för 1 jan gick inte att läsa kl. 17.10), Skipass snöprognos 31 dec kl. 09.35 (1 972 m), mätstationer chamonix.com 31 dec kl. 14.10. Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
+    "kalla": "Källor: Météo-France bulletin 31 dec kl. 16 (gäller 1 jan), Skipass snöprognos 31 dec kl. 09.35 (1 972 m), mätstationer chamonix.com 31 dec kl. 14.10. Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
   },
   "berg": {
     "plats": "Le Brévent",
