@@ -1,6 +1,6 @@
 {
   "valid_date": "2027-01-01",
-  "updated": "2027-01-01T04:55:00+01:00",
+  "updated": "2027-01-01T17:35:00+01:00",
   "fresh_cm": null,
   "line": "Storm och massor av nysnö i dag!",
   "where": "–",
@@ -258,41 +258,41 @@
       ]
     },
     "stationer": {
-      "asof": "31 dec kl. 14.10",
+      "asof": "1 jan kl. 16.10",
       "lista": [
         {
           "namn": "Chamonix",
           "alt": 1042,
-          "temp": 2,
-          "by": 24,
-          "sno": 9
+          "temp": -2,
+          "by": 6,
+          "sno": 21
         },
         {
           "namn": "Le Tour",
           "alt": 1500,
-          "temp": -2,
-          "by": 39,
-          "sno": 88
+          "temp": -3,
+          "by": 33,
+          "sno": 109
         },
         {
           "namn": "Aiguilles Rouges",
           "alt": 2365,
-          "temp": -9,
-          "by": 48,
+          "temp": -6,
+          "by": 107,
           "sno": null
         },
         {
           "namn": "Le Couvercle",
           "alt": 2758,
-          "temp": -11,
+          "temp": -7,
           "by": 69,
-          "sno": 198
+          "sno": null
         },
         {
           "namn": "Aiguille du Midi",
           "alt": 3845,
-          "temp": -19,
-          "by": 68,
+          "temp": -12,
+          "by": 138,
           "sno": null
         }
       ]
@@ -455,7 +455,7 @@
         "limit_m": null
       }
     ],
-    "kalla": "Källor: Météo-France bulletin 31 dec kl. 16 (gäller 1 jan), Skipass snöprognos 31 dec kl. 09.35 (1 972 m), mätstationer chamonix.com 31 dec kl. 14.10. Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
+    "kalla": "Källor: Météo-France bulletin 31 dec kl. 16 (gäller 1 jan; bulletinen för 2 jan gick inte att läsa), Skipass snöprognos 31 dec kl. 09.35 (1 972 m), mätstationer chamonix.com 1 jan kl. 16.10. Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
   },
   "berg": {
     "plats": "Le Brévent",
