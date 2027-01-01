@@ -1,6 +1,6 @@
 {
   "valid_date": "2027-01-01",
-  "updated": "2027-01-01T17:35:00+01:00",
+  "updated": "2027-01-01T18:45:00+01:00",
   "fresh_cm": null,
   "line": "Storm och massor av nysnö i dag!",
   "where": "–",
@@ -12,19 +12,326 @@
     "limit_m": null,
     "problem": "Nysnöflak på alla sidor, värst N–O. Fara 3 stiger till 4 under dagen."
   },
-  "sources": "Météo-France (via chamonix.com), chamonix.com, Skipass",
+  "sources": "Météo-France (bulletin-avalanche.fr, chamonix.com), Mountain-Forecast, Lumiplan, chamonix.com, Skipass",
   "pistes": {
-    "asof": "21 dec kl. 19.14",
-    "areas": []
+    "asof": "1 jan kl. 11.55",
+    "areas": [
+      {
+        "name": "Grands Montets",
+        "lifts": [
+          7,
+          8
+        ],
+        "hours": "09.30–16.45",
+        "note": "Bochard stängd av stormvind",
+        "runs": {
+          "g": {
+            "open": [
+              "Marmottons",
+              "Croix de Lognan",
+              "Le Pré"
+            ],
+            "closed": 0
+          },
+          "b": {
+            "open": [
+              "Arolles",
+              "Coqs",
+              "Tabe",
+              "Pradian"
+            ],
+            "closed": 0
+          },
+          "r": {
+            "open": [
+              "Bochard Bas",
+              "Combes",
+              "Pierre à Ric"
+            ],
+            "closed": 1
+          },
+          "s": {
+            "open": [
+              "Pylônes Bas",
+              "Blanchots",
+              "Variante Hôtel"
+            ],
+            "closed": 2
+          }
+        },
+        "snow": {
+          "depth": 320,
+          "fresh": 38,
+          "last": "1 jan"
+        },
+        "lift_names": {
+          "open": [
+            "Plan Joran",
+            "Lognan",
+            "La Herse",
+            "Retour Pendant",
+            "Tabe",
+            "Petit Marmottons",
+            "Marmottons"
+          ],
+          "closed": [
+            "Bochard"
+          ]
+        }
+      },
+      {
+        "name": "Brévent",
+        "lifts": [
+          2,
+          11
+        ],
+        "hours": "09.00–16.45",
+        "note": "Högre delar stängda, storm",
+        "runs": {
+          "g": {
+            "open": [
+              "Samaran"
+            ],
+            "closed": 3
+          },
+          "b": {
+            "open": [],
+            "closed": 7
+          },
+          "r": {
+            "open": [],
+            "closed": 5
+          },
+          "s": {
+            "open": [],
+            "closed": 3
+          }
+        },
+        "snow": {
+          "depth": 190,
+          "fresh": 38,
+          "last": "1 jan"
+        },
+        "lift_names": {
+          "open": [
+            "Tapis Savoy",
+            "Samaran"
+          ],
+          "closed": [
+            "Planpraz",
+            "Altitude 2000",
+            "Brévent",
+            "Charlanon",
+            "Parsa",
+            "Sources",
+            "Col Cornu",
+            "Funi 2000",
+            "Savoy"
+          ]
+        }
+      },
+      {
+        "name": "Flégère",
+        "lifts": [
+          0,
+          6
+        ],
+        "hours": "08.50–16.30",
+        "note": "Hela området stängt",
+        "runs": {
+          "g": {
+            "open": [],
+            "closed": 2
+          },
+          "b": {
+            "open": [],
+            "closed": 3
+          },
+          "r": {
+            "open": [],
+            "closed": 7
+          },
+          "s": {
+            "open": [],
+            "closed": 3
+          }
+        },
+        "snow": {
+          "depth": 200,
+          "fresh": 40,
+          "last": "1 jan"
+        },
+        "lift_names": {
+          "open": [],
+          "closed": [
+            "Flégère",
+            "Index",
+            "Floria",
+            "Evettes",
+            "Chavanne",
+            "Trappe"
+          ]
+        }
+      },
+      {
+        "name": "Balme",
+        "lifts": [
+          0,
+          9
+        ],
+        "hours": "09.00–16.30",
+        "note": "Hela området stängt",
+        "runs": {
+          "g": {
+            "open": [],
+            "closed": 0
+          },
+          "b": {
+            "open": [],
+            "closed": 10
+          },
+          "r": {
+            "open": [],
+            "closed": 11
+          },
+          "s": {
+            "open": [],
+            "closed": 1
+          }
+        },
+        "snow": {
+          "depth": 110,
+          "fresh": 35,
+          "last": "1 jan"
+        },
+        "lift_names": {
+          "open": [],
+          "closed": [
+            "Charamillon",
+            "Vallorcine",
+            "Autannes",
+            "Tête de Balme",
+            "Aiguillette",
+            "Arve",
+            "Col",
+            "Plan des Reines",
+            "Posettes"
+          ]
+        }
+      },
+      {
+        "name": "Les Houches",
+        "lifts": [
+          12,
+          14
+        ],
+        "hours": "08.45–16.30",
+        "note": "Snöbrist på flera pister",
+        "runs": {
+          "g": {
+            "open": [
+              "Ecole",
+              "Mont-Blanc",
+              "Prarion"
+            ],
+            "closed": 0
+          },
+          "b": {
+            "open": [
+              "Chamois",
+              "La Cha",
+              "Aillouds Supérieur",
+              "Mélèzes",
+              "Piste à Léon"
+            ],
+            "closed": 4
+          },
+          "r": {
+            "open": [
+              "Bellevue",
+              "Col de Voza",
+              "Fontaine",
+              "Grand Bois",
+              "Mur Épines Sup.",
+              "Praz Dru",
+              "Stade Chamois",
+              "Stade FIS",
+              "Stade Grand Bois",
+              "Table d'Orientation"
+            ],
+            "closed": 7
+          },
+          "s": {
+            "open": [
+              "Variante Hôtel",
+              "Kandahar Supérieur",
+              "Schuss des Dames"
+            ],
+            "closed": 2
+          }
+        },
+        "snow": {
+          "depth": 80,
+          "fresh": 10,
+          "last": "1 jan"
+        },
+        "lift_names": {
+          "open": [
+            "Bellevue",
+            "Prarion",
+            "Mélèzes",
+            "Crozat",
+            "Ecole",
+            "Kandahar",
+            "Schuss des Dames",
+            "Voza-Prarion",
+            "Grands Bois",
+            "Mont-Blanc",
+            "Tapis Ecole",
+            "Col de Voza"
+          ],
+          "closed": [
+            "Maisonneuve",
+            "Plancerts"
+          ]
+        }
+      }
+    ]
   },
   "temp": {
     "lo": null,
     "hi": null,
     "alt": 2525
   },
-  "tomorrow": null,
+  "tomorrow": {
+    "valid_date": "2027-01-02",
+    "title": "snöstorm och hög lavinfara",
+    "text": "Kraftigt snöfall, runt 30 cm nysnö. Lavinfara 4: håll dig i öppna pister.",
+    "fresh": {
+      "lo": 32,
+      "hi": 32
+    },
+    "where": "Grands Montets",
+    "where_note": "öppna pister",
+    "wind": {
+      "alt": 2000,
+      "am": 35,
+      "pm": 15
+    },
+    "temp": {
+      "lo": -11,
+      "hi": -7,
+      "alt": 2525
+    },
+    "avalanche": {
+      "upper": 4,
+      "lower": 4,
+      "limit_m": null,
+      "problem": "Nysnöflak överallt, mycket lättutlösta. Stora spontana skred möjliga."
+    }
+  },
   "rapport": {
-    "galler": "2027-01-01",
+    "galler": "2027-01-02",
     "snotacke": {
       "hojder": [
         {
@@ -43,138 +350,126 @@
           "sol": 190
         }
       ],
-      "skidbart": "1 300–1 400 m",
-      "normalt": "Normalt för säsongen på alla höjder.",
+      "skidbart": "Från 900 m",
+      "normalt": "Ungefär normalt för säsongen på alla höjder.",
       "kvalitet": [
         {
-          "var": "Över 1 400 m",
-          "hur": "40–50 cm mycket vindpåverkad nysnö på morgonen."
+          "var": "Från 1 000 m",
+          "hur": "10–15 cm vindpåverkad nysnö under lördagen."
         },
         {
-          "var": "Under dagen",
-          "hur": "30–40 cm till mellan kl. 06 och midnatt."
+          "var": "Över 1 500 m",
+          "hur": "30–40 cm nysnö på ca 30 cm kall, lätt snö."
         },
         {
-          "var": "Kammar",
-          "hur": "Stora snöhängen och drivor."
+          "var": "Kammar och toppar",
+          "hur": "Renblåsta av stormen, stora snöhängen."
         }
       ]
     },
     "snofall": {
       "dagar": [
         {
-          "d": "2027-01-01",
-          "lo": 27,
-          "hi": 27,
-          "rs": 900,
-          "tmin": -9,
+          "d": "2027-01-02",
+          "lo": 14,
+          "hi": 14,
+          "rs": 1210,
+          "tmin": -10,
           "tmax": -4
         },
         {
-          "d": "2027-01-02",
-          "lo": 35,
-          "hi": 35,
-          "rs": 1280,
-          "tmin": -9,
-          "tmax": -3
-        },
-        {
           "d": "2027-01-03",
-          "lo": 8,
-          "hi": 8,
-          "rs": 290,
+          "lo": 5,
+          "hi": 5,
+          "rs": 390,
           "tmin": -13,
-          "tmax": -10
+          "tmax": -9
         },
         {
           "d": "2027-01-04",
-          "lo": 0,
-          "hi": 0,
-          "rs": 270,
-          "tmin": -14,
-          "tmax": -10
+          "lo": 3,
+          "hi": 3,
+          "rs": 290,
+          "tmin": -13,
+          "tmax": -9
         },
         {
           "d": "2027-01-05",
           "lo": 0,
           "hi": 0,
-          "rs": 740,
-          "tmin": -14,
-          "tmax": -6
+          "rs": 440,
+          "tmin": -15,
+          "tmax": -8
         },
         {
           "d": "2027-01-06",
           "lo": 0,
           "hi": 0,
-          "rs": 1270,
-          "tmin": -5,
-          "tmax": -3
+          "rs": 1470,
+          "tmin": -6,
+          "tmax": -1
         },
         {
           "d": "2027-01-07",
-          "lo": 2,
-          "hi": 2,
-          "rs": 2100,
-          "tmin": -3,
+          "lo": 0,
+          "hi": 0,
+          "rs": 2060,
+          "tmin": -2,
           "tmax": 2
         }
       ],
-      "senaste": []
+      "senaste": [
+        {
+          "omr": "Grands Montets",
+          "cm": 38,
+          "d": "2027-01-01"
+        },
+        {
+          "omr": "Brévent",
+          "cm": 38,
+          "d": "2027-01-01"
+        },
+        {
+          "omr": "Flégère",
+          "cm": 40,
+          "d": "2027-01-01"
+        },
+        {
+          "omr": "Balme",
+          "cm": 35,
+          "d": "2027-01-01"
+        },
+        {
+          "omr": "Les Houches",
+          "cm": 10,
+          "d": "2027-01-01"
+        }
+      ]
     },
     "lavin": {
       "problem": [
         {
-          "namn": "Vindflak",
-          "hojd": "Alla höjder",
-          "vader": [
-            "N",
-            "NO",
-            "O",
-            "SO",
-            "S",
-            "SV",
-            "V",
-            "NV"
-          ],
-          "storlek": "2–3",
-          "text": "Många lättutlösta flak, tjockare under dagen, flest i N–O-läsidor."
-        },
-        {
-          "namn": "Svagt skikt",
-          "hojd": "Över 2 500 m (N), 2 800 m (S)",
-          "vader": [
-            "N",
-            "NO",
-            "O",
-            "SO",
-            "S",
-            "SV",
-            "V",
-            "NV"
-          ],
-          "storlek": "3",
-          "text": "Flak kan bli tjockare och större på gammalt svagt skikt."
-        },
-        {
           "namn": "Nysnö",
           "hojd": "Alla höjder",
           "vader": [
+            "N",
+            "NO",
+            "O",
+            "SO",
+            "S",
+            "SV",
             "V",
-            "SV"
+            "NV"
           ],
-          "storlek": "2–3",
-          "text": "Spontana skred ökar under snöfallet, sent ev. med pudermoln."
+          "storlek": "2–3 (4)",
+          "text": "Mycket lättutlösta flak även i skog, brottkant 80 cm till över 1 m."
         }
       ],
-      "trend": "Lördag: snöfall till söndag morgon (30–40 cm), vinden avtar, risken 4 (stor)."
+      "trend": "Söndag: spontana skred avtar sakta när snöfallet upphör, men utlöst risk förblir hög."
     },
     "vind": {
-      "start": "2026-12-25",
+      "start": "2026-12-26",
       "h2000": [
-        40,
-        35,
-        45,
-        45,
         40,
         25,
         10,
@@ -198,13 +493,13 @@
         60,
         70,
         40,
-        60
+        60,
+        40,
+        55,
+        70,
+        55
       ],
       "h4000": [
-        120,
-        110,
-        100,
-        90,
         70,
         50,
         25,
@@ -228,32 +523,36 @@
         90,
         100,
         80,
-        90
+        90,
+        75,
+        90,
+        120,
+        100
       ],
       "prognos": [
         {
           "namn": "Natt",
-          "h2000": 60,
-          "h4000": 100,
-          "noll": 900
+          "h2000": 55,
+          "h4000": 90,
+          "noll": 1600
         },
         {
           "namn": "Morgon",
-          "h2000": 60,
-          "h4000": 100,
-          "noll": 1100
+          "h2000": 35,
+          "h4000": 55,
+          "noll": 1600
         },
         {
           "namn": "Eftermiddag",
-          "h2000": 100,
-          "h4000": 130,
-          "noll": 1500
+          "h2000": 15,
+          "h4000": 50,
+          "noll": 1200
         },
         {
           "namn": "Kväll",
-          "h2000": 100,
-          "h4000": 160,
-          "noll": 1600
+          "h2000": 10,
+          "h4000": 50,
+          "noll": 600
         }
       ]
     },
@@ -452,231 +751,232 @@
         "d": "2027-01-01",
         "upper": 4,
         "lower": 4,
+        "limit_m": null,
+        "depth": {
+          "Grands Montets": 320,
+          "Brévent": 190,
+          "Flégère": 200,
+          "Balme": 110,
+          "Les Houches": 80
+        }
+      },
+      {
+        "d": "2027-01-02",
+        "upper": 4,
+        "lower": 4,
         "limit_m": null
       }
     ],
-    "kalla": "Källor: Météo-France bulletin 31 dec kl. 16 (gäller 1 jan; bulletinen för 2 jan gick inte att läsa), Skipass snöprognos 31 dec kl. 09.35 (1 972 m), mätstationer chamonix.com 1 jan kl. 16.10. Mountain-Forecast (berg från 22 dec kl. 06.00), pistrapporten och liftbolagets snödjup gick inte att läsa."
+    "kalla": "Källor: Météo-France bulletin 1 jan kl. 16 (gäller 2 jan, bulletin-avalanche.fr; snödjup per höjd från bulletinen 31 dec), Mountain-Forecast Le Brévent 1 jan kl. 18.00, Lumiplan pistrapport 1 jan kl. 11.55, Skipass snöprognos 1 jan kl. 09.35 (1 972 m), mätstationer chamonix.com 1 jan kl. 16.10."
   },
   "berg": {
     "plats": "Le Brévent",
     "alt": 2525,
-    "asof": "22 dec kl. 06.00",
+    "asof": "1 jan kl. 18.00",
     "rader": [
       {
-        "d": "2026-12-22",
+        "d": "2027-01-01",
+        "del": "Eftermiddag",
+        "v": "Kraftig snö",
+        "w": 45,
+        "r": 225,
+        "s": 17,
+        "hi": -6,
+        "lo": -7,
+        "k": -18,
+        "noll": null
+      },
+      {
+        "d": "2027-01-01",
+        "del": "Natt",
+        "v": "Kraftig snö",
+        "w": 25,
+        "r": 247.5,
+        "s": 15,
+        "hi": -8,
+        "lo": -9,
+        "k": -17,
+        "noll": null
+      },
+      {
+        "d": "2027-01-02",
+        "del": "Förmiddag",
+        "v": "Lätt snö",
+        "w": 15,
+        "r": 247.5,
+        "s": 5,
+        "hi": -7,
+        "lo": -7,
+        "k": -13,
+        "noll": null
+      },
+      {
+        "d": "2027-01-02",
+        "del": "Eftermiddag",
+        "v": "Kraftig snö",
+        "w": 15,
+        "r": 270,
+        "s": 12,
+        "hi": -9,
+        "lo": -11,
+        "k": -19,
+        "noll": null
+      },
+      {
+        "d": "2027-01-02",
+        "del": "Natt",
+        "v": "Snö",
+        "w": 15,
+        "r": 337.5,
+        "s": 8,
+        "hi": -14,
+        "lo": -15,
+        "k": -23,
+        "noll": null
+      },
+      {
+        "d": "2027-01-03",
+        "del": "Förmiddag",
+        "v": "Lätt snö",
+        "w": 15,
+        "r": 0,
+        "s": 2,
+        "hi": -14,
+        "lo": -15,
+        "k": -23,
+        "noll": null
+      },
+      {
+        "d": "2027-01-03",
+        "del": "Eftermiddag",
+        "v": "Snöbyar",
+        "w": 10,
+        "r": 0,
+        "s": 1,
+        "hi": -14,
+        "lo": -15,
+        "k": -20,
+        "noll": null
+      },
+      {
+        "d": "2027-01-03",
+        "del": "Natt",
+        "v": "Klart",
+        "w": 5,
+        "r": 0,
+        "s": 0,
+        "hi": -14,
+        "lo": -15,
+        "k": -20,
+        "noll": null
+      },
+      {
+        "d": "2027-01-04",
         "del": "Förmiddag",
         "v": "Mulet",
         "w": 10,
-        "r": 202.5,
+        "r": 247.5,
         "s": 0,
-        "hi": -6,
-        "lo": -7,
-        "k": -10,
-        "noll": 1350
+        "hi": -13,
+        "lo": -14,
+        "k": -20,
+        "noll": null
       },
       {
-        "d": "2026-12-22",
+        "d": "2027-01-04",
         "del": "Eftermiddag",
-        "v": "Växlande",
-        "w": 0,
-        "r": 0,
+        "v": "Snöbyar",
+        "w": 10,
+        "r": 337.5,
+        "s": 2,
+        "hi": -15,
+        "lo": -16,
+        "k": -24,
+        "noll": null
+      },
+      {
+        "d": "2027-01-04",
+        "del": "Natt",
+        "v": "Klart",
+        "w": 15,
+        "r": 22.5,
+        "s": 0,
+        "hi": -13,
+        "lo": -16,
+        "k": -24,
+        "noll": null
+      },
+      {
+        "d": "2027-01-05",
+        "del": "Förmiddag",
+        "v": "Klart",
+        "w": 20,
+        "r": 22.5,
+        "s": 0,
+        "hi": -7,
+        "lo": -10,
+        "k": -18,
+        "noll": null
+      },
+      {
+        "d": "2027-01-05",
+        "del": "Eftermiddag",
+        "v": "Klart",
+        "w": 15,
+        "r": 22.5,
         "s": 0,
         "hi": -7,
         "lo": -7,
-        "k": -7,
-        "noll": 1250
+        "k": -14,
+        "noll": null
       },
       {
-        "d": "2026-12-22",
+        "d": "2027-01-05",
         "del": "Natt",
-        "v": "Växlande",
-        "w": 5,
-        "r": 0,
-        "s": 0,
-        "hi": -6,
-        "lo": -7,
-        "k": -10,
-        "noll": 750
-      },
-      {
-        "d": "2026-12-23",
-        "del": "Förmiddag",
-        "v": "Mulet",
+        "v": "Klart",
         "w": 10,
         "r": 0,
         "s": 0,
         "hi": -5,
         "lo": -6,
-        "k": -10,
-        "noll": 1200
+        "k": -11,
+        "noll": null
       },
       {
-        "d": "2026-12-23",
-        "del": "Eftermiddag",
-        "v": "Växlande",
-        "w": 15,
-        "r": 0,
-        "s": 0,
-        "hi": -5,
-        "lo": -6,
-        "k": -12,
-        "noll": 1350
-      },
-      {
-        "d": "2026-12-23",
-        "del": "Natt",
+        "d": "2027-01-06",
+        "del": "Förmiddag",
         "v": "Klart",
-        "w": 20,
-        "r": 22.5,
+        "w": 10,
+        "r": 0,
         "s": 0,
         "hi": -3,
-        "lo": -5,
-        "k": -11,
-        "noll": 800
+        "lo": -4,
+        "k": -8,
+        "noll": null
       },
       {
-        "d": "2026-12-24",
-        "del": "Förmiddag",
-        "v": "Klart",
-        "w": 20,
-        "r": 22.5,
-        "s": 0,
-        "hi": 0,
-        "lo": -1,
-        "k": -6,
-        "noll": 2050
-      },
-      {
-        "d": "2026-12-24",
-        "del": "Eftermiddag",
-        "v": "Klart",
-        "w": 20,
-        "r": 45,
-        "s": 0,
-        "hi": -1,
-        "lo": -1,
-        "k": -6,
-        "noll": 2300
-      },
-      {
-        "d": "2026-12-24",
-        "del": "Natt",
-        "v": "Klart",
-        "w": 15,
-        "r": 22.5,
-        "s": 0,
-        "hi": 0,
-        "lo": -1,
-        "k": -6,
-        "noll": 2100
-      },
-      {
-        "d": "2026-12-25",
-        "del": "Förmiddag",
-        "v": "Klart",
-        "w": 15,
-        "r": 22.5,
-        "s": 0,
-        "hi": 3,
-        "lo": 1,
-        "k": -3,
-        "noll": 2750
-      },
-      {
-        "d": "2026-12-25",
+        "d": "2027-01-06",
         "del": "Eftermiddag",
         "v": "Växlande",
-        "w": 20,
-        "r": 45,
-        "s": 0,
-        "hi": 3,
-        "lo": 3,
-        "k": -1,
-        "noll": 3500
-      },
-      {
-        "d": "2026-12-25",
-        "del": "Natt",
-        "v": "Klart",
         "w": 15,
-        "r": 45,
+        "r": 0,
         "s": 0,
-        "hi": 5,
-        "lo": 4,
-        "k": 0,
-        "noll": 3650
-      },
-      {
-        "d": "2026-12-26",
-        "del": "Förmiddag",
-        "v": "Klart",
-        "w": 5,
-        "r": 67.5,
-        "s": 0,
-        "hi": 5,
-        "lo": 5,
-        "k": 4,
-        "noll": 3750
-      },
-      {
-        "d": "2026-12-26",
-        "del": "Eftermiddag",
-        "v": "Klart",
-        "w": 5,
-        "r": 292.5,
-        "s": 0,
-        "hi": 5,
-        "lo": 3,
-        "k": 1,
-        "noll": 3600
-      },
-      {
-        "d": "2026-12-26",
-        "del": "Natt",
-        "v": "Växlande",
-        "w": 5,
-        "r": 315,
-        "s": 0,
-        "hi": 1,
+        "hi": -2,
         "lo": -3,
-        "k": -7,
-        "noll": 2900
+        "k": -8,
+        "noll": null
       },
       {
-        "d": "2026-12-27",
-        "del": "Förmiddag",
+        "d": "2027-01-06",
+        "del": "Natt",
         "v": "Växlande",
         "w": 10,
-        "r": 315,
-        "s": 0,
-        "hi": -4,
-        "lo": -5,
-        "k": -10,
-        "noll": 1600
-      },
-      {
-        "d": "2026-12-27",
-        "del": "Eftermiddag",
-        "v": "Växlande",
-        "w": 20,
         "r": 22.5,
         "s": 0,
-        "hi": -6,
-        "lo": -8,
-        "k": -15,
-        "noll": 1450
-      },
-      {
-        "d": "2026-12-27",
-        "del": "Natt",
-        "v": "Klart",
-        "w": 15,
-        "r": 22.5,
-        "s": 0,
-        "hi": -5,
-        "lo": -8,
-        "k": -14,
-        "noll": 600
+        "hi": -1,
+        "lo": -3,
+        "k": -8,
+        "noll": null
       }
     ]
   }
