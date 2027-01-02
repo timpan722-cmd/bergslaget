@@ -1,18 +1,44 @@
 {
-  "valid_date": "2027-01-01",
-  "updated": "2027-01-01T18:45:00+01:00",
+  "valid_date": "2027-01-02",
+  "updated": "2027-01-02T04:55:00+01:00",
   "fresh_cm": null,
-  "line": "Storm och massor av nysnö i dag!",
-  "where": "–",
-  "where_note": "Pistrapport saknas",
-  "days": [],
+  "line": "Nysnö i massor – och mer faller i dag!",
+  "where": "Grands Montets",
+  "where_note": "öppna pister",
+  "days": [
+    {
+      "name": "Lör",
+      "lo": 25,
+      "hi": 25
+    },
+    {
+      "name": "Sön",
+      "lo": 3,
+      "hi": 3
+    },
+    {
+      "name": "Mån",
+      "lo": 2,
+      "hi": 2
+    },
+    {
+      "name": "Tis",
+      "lo": 0,
+      "hi": 0
+    },
+    {
+      "name": "Ons",
+      "lo": 0,
+      "hi": 0
+    }
+  ],
   "avalanche": {
     "upper": 4,
     "lower": 4,
     "limit_m": null,
-    "problem": "Nysnöflak på alla sidor, värst N–O. Fara 3 stiger till 4 under dagen."
+    "problem": "Nysnöflak på alla sidor och höjder, mycket lättutlösta. Storlek 2–3."
   },
-  "sources": "Météo-France (bulletin-avalanche.fr, chamonix.com), Mountain-Forecast, Lumiplan, chamonix.com, Skipass",
+  "sources": "Météo-France (chamonix.com), Mountain-Forecast, Lumiplan, chamonix.com, Skipass",
   "pistes": {
     "asof": "1 jan kl. 11.55",
     "areas": [
@@ -299,37 +325,11 @@
     ]
   },
   "temp": {
-    "lo": null,
-    "hi": null,
+    "lo": -11,
+    "hi": -7,
     "alt": 2525
   },
-  "tomorrow": {
-    "valid_date": "2027-01-02",
-    "title": "snöstorm och hög lavinfara",
-    "text": "Kraftigt snöfall, runt 30 cm nysnö. Lavinfara 4: håll dig i öppna pister.",
-    "fresh": {
-      "lo": 32,
-      "hi": 32
-    },
-    "where": "Grands Montets",
-    "where_note": "öppna pister",
-    "wind": {
-      "alt": 2000,
-      "am": 35,
-      "pm": 15
-    },
-    "temp": {
-      "lo": -11,
-      "hi": -7,
-      "alt": 2525
-    },
-    "avalanche": {
-      "upper": 4,
-      "lower": 4,
-      "limit_m": null,
-      "problem": "Nysnöflak överallt, mycket lättutlösta. Stora spontana skred möjliga."
-    }
-  },
+  "tomorrow": null,
   "rapport": {
     "galler": "2027-01-02",
     "snotacke": {
@@ -416,6 +416,14 @@
           "rs": 2060,
           "tmin": -2,
           "tmax": 2
+        },
+        {
+          "d": "2027-01-08",
+          "lo": 0,
+          "hi": 0,
+          "rs": 3190,
+          "tmin": 2,
+          "tmax": 6
         }
       ],
       "senaste": [
@@ -767,7 +775,7 @@
         "limit_m": null
       }
     ],
-    "kalla": "Källor: Météo-France bulletin 1 jan kl. 16 (gäller 2 jan, bulletin-avalanche.fr; snödjup per höjd från bulletinen 31 dec), Mountain-Forecast Le Brévent 1 jan kl. 18.00, Lumiplan pistrapport 1 jan kl. 11.55, Skipass snöprognos 1 jan kl. 09.35 (1 972 m), mätstationer chamonix.com 1 jan kl. 16.10."
+    "kalla": "Källor: Météo-France bulletin 1 jan kl. 16 (gäller 2 jan, chamonix.com; snödjup per höjd från bulletinen 31 dec), Mountain-Forecast Le Brévent 1 jan kl. 18.00 (ej uppdaterad i natt), Lumiplan pistrapport 1 jan kl. 11.55 (ej uppdaterad i natt), Skipass snöprognos 1 jan kl. 09.35 (1 972 m), mätstationer chamonix.com 1 jan kl. 16.10."
   },
   "berg": {
     "plats": "Le Brévent",
